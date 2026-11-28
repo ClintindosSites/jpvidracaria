@@ -20,7 +20,9 @@ const montserrat = Montserrat({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL(company.website || "https://jpvidracaria.com.br"),
+  metadataBase: new URL(
+    company.website || "https://jpvidracaria-pi.vercel.app"
+  ),
 
   title: {
     default: "Vidraçaria em BH | JP Vidraçaria",

@@ -1,7 +1,7 @@
 import type { ServiceDetail } from "@/types/service-detail";
 
 export const boxDetail: ServiceDetail = {
-  slug: "box-para-banheiro-bh",
+  slug: "box-para-banheiro-sob-medida-em-bh",
 
   hero: {
     badge: "Box para banheiro em Belo Horizonte",

@@ -2,7 +2,7 @@ import type { Service } from "@/types/services";
 
 export const services: Service[] = [
   {
-    slug: "box-para-banheiro-bh",
+    slug: "box-para-banheiro-sob-medida-em-bh",
     title: "Box para Banheiro",
     shortDescription: "Mais conforto, segurança e elegância para seu banheiro.",
     description:
@@ -18,7 +18,7 @@ export const services: Service[] = [
     },
   },
   {
-    slug: "espelhos-sob-medida-bh",
+    slug: "espelhos-sob-medida-sob-medida-em-bh",
     title: "Espelhos Sob Medida",
     shortDescription:
       "Amplitude, sofisticação e personalidade para seus ambientes.",
@@ -34,7 +34,7 @@ export const services: Service[] = [
     },
   },
   {
-    slug: "portas-de-vidro-bh",
+    slug: "portas-de-vidro-sob-medida-em-bh",
     title: "Portas de Vidro",
     shortDescription: "Modernidade, luminosidade e integração dos ambientes.",
     description:
@@ -49,7 +49,7 @@ export const services: Service[] = [
     },
   },
   {
-    slug: "janelas-de-vidro-bh",
+    slug: "janelas-de-vidro-sob-medida-em-bh",
     title: "Janelas de Vidro",
     shortDescription:
       "Mais iluminação natural e funcionalidade para seu imóvel.",
@@ -65,7 +65,7 @@ export const services: Service[] = [
     },
   },
   {
-    slug: "esquadrias-de-aluminio-bh",
+    slug: "esquadrias-de-aluminio-sob-medida-em-bh",
     title: "Esquadrias de Alumínio",
     shortDescription:
       "Resistência, beleza e acabamento que valorizam seu projeto.",
@@ -82,7 +82,7 @@ export const services: Service[] = [
     },
   },
   {
-    slug: "pergolados-de-vidro-bh",
+    slug: "pergolados-de-vidro-sob-medida-em-bh",
     title: "Pergolados de Vidro",
     shortDescription:
       "Proteção, elegância e iluminação natural para suas áreas externas.",
@@ -96,6 +96,31 @@ export const services: Service[] = [
       title: "Pergolados de Vidro Sob Medida em BH",
       description:
         "Pergolados de vidro sob medida em Belo Horizonte para varandas, áreas gourmet e espaços de lazer. Solicite seu orçamento com a JP Vidraçaria.",
+    },
+  },
+  {
+    slug: "armarios-de-vidro-sob-medida-em-bh",
+
+    title: "Armários de Vidro",
+
+    shortDescription:
+      "Fechamentos de pia e armários de vidro sob medida para cozinhas, banheiros e áreas gourmet.",
+
+    description:
+      "Transforme seus ambientes com armários de vidro personalizados, resistentes à umidade, fáceis de limpar e com excelente custo-benefício.",
+
+    image: "/images/services/armario-de-vidro/armarioCTA.webp",
+
+    imageAlt:
+      "Armário de pia com portas de vidro preto e estrutura de alumínio",
+
+    icon: "layers",
+
+    seo: {
+      title: "Armários de Vidro e Fechamento de Pia em BH",
+
+      description:
+        "Fechamento de pia e armários de vidro sob medida em Belo Horizonte. Solicite seu orçamento com a JP Vidraçaria.",
     },
   },
 ];

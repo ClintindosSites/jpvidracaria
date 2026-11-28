@@ -55,32 +55,45 @@ export async function generateMetadata({
 
   const description = detail?.seo.description || service.seo.description;
 
+  const image = detail?.seo.image || detail?.hero.image || service.image;
+
+  const url = `/servicos/${slug}`;
+
   return {
     title,
     description,
 
     alternates: {
-      canonical: `/servicos/${slug}`,
+      canonical: url,
     },
 
     robots: {
-      index: false,
+      index: Boolean(detail),
       follow: true,
     },
 
     openGraph: {
       title,
       description,
-      type: "website",
-      locale: "pt_BR",
+      url,
       siteName: "JP Vidraçaria",
+      locale: "pt_BR",
+      type: "website",
 
       images: [
         {
-          url: detail?.hero.image || service.image,
-          alt: detail?.hero.imageAlt || service.imageAlt,
+          url: image,
+          alt: title,
+          ...(detail?.seo.image ? { width: 1200, height: 630 } : {}),
         },
       ],
+    },
+
+    twitter: {
+      card: "summary_large_image",
+      title,
+      description,
+      images: [image],
     },
   };
 }

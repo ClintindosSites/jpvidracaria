@@ -76,5 +76,6 @@ export interface ServiceDetail {
   seo: {
     title: string;
     description: string;
+    image?: string;
   };
 }
