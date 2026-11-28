@@ -109,7 +109,7 @@ export const services: Service[] = [
     description:
       "Transforme seus ambientes com armários de vidro personalizados, resistentes à umidade, fáceis de limpar e com excelente custo-benefício.",
 
-    image: "/images/services/armario-de-vidro/armarioCTA.webp",
+    image: "/images/services/armario-de-vidro/armarioCta.webp",
 
     imageAlt:
       "Armário de pia com portas de vidro preto e estrutura de alumínio",
