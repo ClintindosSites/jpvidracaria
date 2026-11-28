@@ -18,7 +18,7 @@ export const services: Service[] = [
     },
   },
   {
-    slug: "espelhos-sob-medida-sob-medida-em-bh",
+    slug: "espelhos-sob-medida-em-bh",
     title: "Espelhos Sob Medida",
     shortDescription:
       "Amplitude, sofisticação e personalidade para seus ambientes.",

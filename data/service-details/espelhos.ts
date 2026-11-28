@@ -1,7 +1,7 @@
 import type { ServiceDetail } from "@/types/service-detail";
 
 export const espelhosDetail: ServiceDetail = {
-  slug: "espelhos-sob-medida-sob-medida-em-bh",
+  slug: "espelhos-sob-medida-em-bh",
 
   // HERO
 
