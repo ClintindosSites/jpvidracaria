@@ -15,7 +15,7 @@ export const espelhosDetail: ServiceDetail = {
     description:
       "Valorize sua decoração, amplie visualmente seus ambientes e conquiste um acabamento sofisticado com espelhos desenvolvidos especialmente para seu espaço.",
 
-    image: "/images/services/espelhos.webp",
+    image: "/images/services/espelhos/espelho-hero.webp",
 
     imageAlt: "Sala de jantar moderna com espelho decorativo sob medida",
 
@@ -43,7 +43,7 @@ export const espelhosDetail: ServiceDetail = {
         description:
           "Transforme seu banheiro com um espelho que combina praticidade, elegância e um acabamento perfeitamente integrado à decoração.",
 
-        image: "/images/services/espelhos/banheiro.webp",
+        image: "/images/services/espelhos/espelho-banheiro.webp",
 
         imageAlt:
           "Espelho sob medida instalado sobre bancada de banheiro moderno",
@@ -55,7 +55,7 @@ export const espelhosDetail: ServiceDetail = {
         description:
           "Valorize salas, corredores e halls de entrada com espelhos que complementam a decoração e ampliam visualmente os ambientes.",
 
-        image: "/images/services/espelhos/decorativo.webp",
+        image: "/images/services/espelhos/espelho-decorativo.webp",
 
         imageAlt: "Espelho decorativo instalado em sala de jantar",
       },
@@ -66,7 +66,7 @@ export const espelhosDetail: ServiceDetail = {
         description:
           "Formas curvas e assimétricas que trazem personalidade, leveza e um toque contemporâneo para sua decoração.",
 
-        image: "/images/services/espelhos/organico.webp",
+        image: "/images/services/espelhos/espelho-organico.webp",
 
         imageAlt:
           "Espelho orgânico com formato irregular em ambiente residencial",
@@ -78,7 +78,7 @@ export const espelhosDetail: ServiceDetail = {
         description:
           "Uma combinação de iluminação e design para quem deseja um ambiente moderno, funcional e sofisticado.",
 
-        image: "/images/services/espelhos/led.webp",
+        image: "/images/services/espelhos/espelho-led.webp",
 
         imageAlt: "Espelho de banheiro com iluminação LED integrada",
       },
@@ -89,7 +89,7 @@ export const espelhosDetail: ServiceDetail = {
         description:
           "Uma solução marcante para ampliar visualmente salas, academias, closets e estabelecimentos comerciais.",
 
-        image: "/images/services/espelhos/parede-inteira.webp",
+        image: "/images/services/espelhos/espelho-parede-inteira.webp",
 
         imageAlt: "Parede de sala de jantar revestida com espelhos sob medida",
       },
@@ -100,7 +100,7 @@ export const espelhosDetail: ServiceDetail = {
         description:
           "Mais conforto e praticidade na sua rotina com espelhos de corpo inteiro personalizados para seu espaço.",
 
-        image: "/images/services/espelhos/closet.webp",
+        image: "/images/services/espelhos/espelho-closet.webp",
 
         imageAlt: "Espelho de corpo inteiro instalado em closet planejado",
       },
@@ -187,7 +187,7 @@ export const espelhosDetail: ServiceDetail = {
         description:
           "O clássico espelho de tonalidade neutra, ideal para quem busca versatilidade, luminosidade e fidelidade no reflexo.",
 
-        image: "/images/services/espelhos/cristal.webp",
+        image: "/images/services/espelhos/espelho-prata.webp",
 
         imageAlt:
           "Espelho cristal prata com reflexo neutro em ambiente moderno",
@@ -205,7 +205,7 @@ export const espelhosDetail: ServiceDetail = {
         description:
           "Com uma tonalidade mais quente, o espelho bronze proporciona uma atmosfera acolhedora e sofisticada.",
 
-        image: "/images/services/espelhos/bronze.webp",
+        image: "/images/services/espelhos/espelho-bronze.webp",
 
         imageAlt: "Espelho bronze decorativo em sala de jantar sofisticada",
 
@@ -222,7 +222,7 @@ export const espelhosDetail: ServiceDetail = {
         description:
           "Uma alternativa contemporânea com tonalidade acinzentada, perfeita para composições modernas e personalizadas.",
 
-        image: "/images/services/espelhos/fume.webp",
+        image: "/images/services/espelhos/espelho-fume.webp",
 
         imageAlt: "Espelho fumê cinza instalado em ambiente contemporâneo",
 
@@ -239,7 +239,7 @@ export const espelhosDetail: ServiceDetail = {
         description:
           "O acabamento chanfrado nas bordas cria um efeito decorativo elegante, valorizando os detalhes do espelho.",
 
-        image: "/images/services/espelhos/bisotado.webp",
+        image: "/images/services/espelhos/espelho-bisotado.webp",
 
         imageAlt: "Detalhe das bordas chanfradas de um espelho bisotado",
 
@@ -256,7 +256,7 @@ export const espelhosDetail: ServiceDetail = {
         description:
           "Bordas trabalhadas para proporcionar um acabamento limpo, discreto e moderno, especialmente em projetos sem moldura.",
 
-        image: "/images/services/espelhos/lapidado.webp",
+        image: "/images/services/espelhos/espelho-lapidado.webp",
 
         imageAlt: "Detalhe da borda polida de um espelho lapidado",
 
