@@ -15,7 +15,7 @@ export const portasDetail: ServiceDetail = {
     description:
       "Conquiste ambientes mais modernos, iluminados e sofisticados com portas de vidro desenvolvidas especialmente para seu espaço. Encontre o equilíbrio perfeito entre beleza, funcionalidade e qualidade.",
 
-    image: "/images/services/portas.webp",
+    image: "/images/services/portas-de-vidro/porta-vidro-hero.webp",
 
     imageAlt:
       "Portas de vidro sob medida integrando sala e área externa de uma residência moderna",
@@ -44,7 +44,7 @@ export const portasDetail: ServiceDetail = {
         description:
           "Modernidade e sofisticação em um sistema deslizante que valoriza a integração dos ambientes e proporciona um acabamento contemporâneo.",
 
-        image: "/images/services/portas/slide-door.webp",
+        image: "/images/services/portas-de-vidro/porta-slide-door-card.webp",
 
         imageAlt:
           "Porta de vidro Slide Door instalada em ambiente residencial moderno",
@@ -56,7 +56,7 @@ export const portasDetail: ServiceDetail = {
         description:
           "Uma escolha marcante para quem deseja sofisticação e personalidade. Seu sistema de abertura sobre pivôs proporciona um visual elegante e diferenciado.",
 
-        image: "/images/services/portas/pivotante.webp",
+        image: "/images/services/portas-de-vidro/porta-pivotante-card.webp",
 
         imageAlt:
           "Porta pivotante de vidro com puxador vertical em residência moderna",
@@ -68,7 +68,7 @@ export const portasDetail: ServiceDetail = {
         description:
           "Aproveite melhor seu espaço com uma solução prática, funcional e elegante, ideal para salas, varandas, cozinhas e áreas gourmet.",
 
-        image: "/images/services/portas/correr.webp",
+        image: "/images/projects/porta-de-correr-01.webp",
 
         imageAlt:
           "Porta de correr de vidro com perfis pretos integrando sala e varanda",
@@ -156,7 +156,8 @@ export const portasDetail: ServiceDetail = {
         description:
           "Ideal para quem deseja transparência, luminosidade e integração visual entre os ambientes.",
 
-        image: "/images/services/portas/vidro-incolor.webp",
+        image:
+          "/images/services/portas-de-vidro/porta-vidro-temperado-incolor.webp",
 
         imageAlt: "Porta de vidro temperado incolor em ambiente residencial",
 
@@ -173,7 +174,8 @@ export const portasDetail: ServiceDetail = {
         description:
           "Uma tonalidade acinzentada que proporciona personalidade e sofisticação, reduzindo parcialmente a transparência.",
 
-        image: "/images/services/portas/vidro-fume.webp",
+        image:
+          "/images/services/portas-de-vidro/porta-vidro-temperado-fume.webp",
 
         imageAlt: "Porta de vidro fumê com acabamento moderno",
 
@@ -190,7 +192,8 @@ export const portasDetail: ServiceDetail = {
         description:
           "Uma alternativa elegante para projetos residenciais e comerciais, com tonalidade que acrescenta personalidade ao ambiente.",
 
-        image: "/images/services/portas/vidro-verde.webp",
+        image:
+          "/images/services/portas-de-vidro/porta-vidro-temperado-verde.webp",
 
         imageAlt: "Porta de vidro temperado com tonalidade verde",
 
@@ -207,7 +210,8 @@ export const portasDetail: ServiceDetail = {
         description:
           "Ideal para ambientes que precisam de maior privacidade sem abrir mão da passagem de luz.",
 
-        image: "/images/services/portas/vidro-fosco.webp",
+        image:
+          "/images/services/portas-de-vidro/porta-vidro-temperado-fosco.webp",
 
         imageAlt: "Porta de vidro fosco separando ambientes internos",
 
@@ -224,7 +228,7 @@ export const portasDetail: ServiceDetail = {
         description:
           "Uma alternativa de segurança composta por lâminas de vidro unidas por uma camada intermediária que ajuda a reter fragmentos em caso de quebra.",
 
-        image: "/images/services/portas/vidro-laminado.webp",
+        image: "/images/services/portas-de-vidro/porta-vidro-laminado.webp",
 
         imageAlt: "Detalhe das camadas de um vidro laminado",
 
@@ -241,7 +245,7 @@ export const portasDetail: ServiceDetail = {
         description:
           "Personalize sua porta com acessórios e acabamentos que valorizam o design e contribuem para o funcionamento adequado do conjunto.",
 
-        image: "/images/services/portas/ferragens.webp",
+        image: "/images/services/portas-de-vidro/puxadores-e-ferragens.webp",
 
         imageAlt: "Detalhes de puxadores e ferragens para portas de vidro",
 
@@ -270,7 +274,7 @@ export const portasDetail: ServiceDetail = {
       "Orçamento de acordo com sua necessidade",
     ],
 
-    image: "/images/services/portas/custo-beneficio.webp",
+    image: "/images/services/portas-de-vidro/porta-custo-beneficio.webp",
 
     imageAlt:
       "Residência moderna com porta de vidro integrando sala e área gourmet",
@@ -353,7 +357,7 @@ export const portasDetail: ServiceDetail = {
     description:
       "Transforme seus ambientes com portas de vidro que combinam elegância, funcionalidade e qualidade. Converse com nossa equipe e encontre a solução perfeita para seu imóvel.",
 
-    image: "/images/services/portas/bg-cta.webp",
+    image: "/images/services/portas-de-vidro/porta-bg-cta.webp",
 
     buttonText: "Quero Minha Porta de Vidro",
 
@@ -368,5 +372,6 @@ export const portasDetail: ServiceDetail = {
 
     description:
       "Portas de vidro sob medida em Belo Horizonte. Modelos Slide Door, pivotantes e de correr com instalação profissional. Solicite seu orçamento com a JP Vidraçaria.",
+    image: "/images/services/portas-de-vidro/opengraph-image.webp",
   },
 };

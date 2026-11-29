@@ -376,5 +376,6 @@ export const espelhosDetail: ServiceDetail = {
 
     description:
       "Espelhos sob medida em Belo Horizonte para banheiros, salas, closets e comércios. Modelos decorativos, orgânicos, bisotados e lapidados. Solicite seu orçamento.",
+    image: "/images/services/espelhos/opengraph-image.webp",
   },
 };
