@@ -15,7 +15,7 @@ export const janelasDetail: ServiceDetail = {
     description:
       "Transforme seus ambientes com janelas que combinam beleza, ventilação e iluminação natural. Soluções personalizadas para valorizar seu imóvel e proporcionar mais conforto no dia a dia.",
 
-    image: "/images/services/janelas.webp",
+    image: "/images/services/janelas-de-vidro/janela-vidro-temperado-hero.webp",
 
     imageAlt: "Janela de vidro sob medida instalada em uma residência moderna",
 
@@ -43,7 +43,7 @@ export const janelasDetail: ServiceDetail = {
         description:
           "Com duas folhas fixas e duas móveis, oferece uma ampla abertura central, excelente luminosidade e ventilação. Ideal para salas, quartos e ambientes maiores.",
 
-        image: "/images/services/janelas/quatro-folhas.webp",
+        image: "/images/services/janelas-de-vidro/janela-quatro-folhas.webp",
 
         imageAlt:
           "Janela de vidro de quatro folhas com duas folhas fixas laterais e duas móveis centrais",
@@ -55,7 +55,7 @@ export const janelasDetail: ServiceDetail = {
         description:
           "Com uma folha fixa e uma móvel, é uma solução prática, versátil e com excelente custo-benefício para quartos, cozinhas e outros ambientes residenciais.",
 
-        image: "/images/services/janelas/duas-folhas.webp",
+        image: "/images/services/janelas-de-vidro/janela-duas-folhas.webp",
 
         imageAlt:
           "Janela de vidro de correr com uma folha fixa e uma folha móvel",
@@ -67,7 +67,7 @@ export const janelasDetail: ServiceDetail = {
         description:
           "Compacta e funcional, permite a renovação do ar mesmo em espaços reduzidos. Uma excelente escolha para banheiros, lavanderias e áreas de serviço.",
 
-        image: "/images/services/janelas/basculante.webp",
+        image: "/images/services/janelas-de-vidro/janela-basculante.webp",
 
         imageAlt:
           "Janela basculante de vidro instalada em banheiro residencial",
@@ -79,7 +79,7 @@ export const janelasDetail: ServiceDetail = {
         description:
           "Com abertura projetada para fora, combina ventilação, praticidade e um acabamento moderno, sem comprometer o espaço interno do ambiente.",
 
-        image: "/images/services/janelas/maxim-ar.webp",
+        image: "/images/services/janelas-de-vidro/janela-maxim-ar.webp",
 
         imageAlt: "Janela maxim-ar de vidro aberta para o exterior",
       },
@@ -90,7 +90,7 @@ export const janelasDetail: ServiceDetail = {
         description:
           "Ideal para aproveitar a iluminação natural e valorizar a vista externa. Uma solução elegante para fachadas, corredores e ambientes que não necessitam de abertura.",
 
-        image: "/images/services/janelas/fixa.webp",
+        image: "/images/services/janelas-de-vidro/janela-fixa.webp",
 
         imageAlt:
           "Janela fixa de vidro instalada em ambiente residencial contemporâneo",
@@ -178,7 +178,7 @@ export const janelasDetail: ServiceDetail = {
         description:
           "Uma excelente escolha para quem deseja aproveitar a iluminação natural e manter a integração visual com o ambiente externo.",
 
-        image: "/images/services/janelas/vidro-incolor.webp",
+        image: "/images/services/janelas-de-vidro/vidro-incolor.webp",
 
         imageAlt: "Janela de vidro temperado incolor em ambiente residencial",
 
@@ -195,7 +195,7 @@ export const janelasDetail: ServiceDetail = {
         description:
           "Sua tonalidade característica proporciona um acabamento diferenciado, valorizando fachadas e ambientes residenciais.",
 
-        image: "/images/services/janelas/vidro-verde.webp",
+        image: "/images/services/janelas-de-vidro/vidro-verde.webp",
 
         imageAlt: "Janela residencial com vidro temperado de tonalidade verde",
 
@@ -212,7 +212,7 @@ export const janelasDetail: ServiceDetail = {
         description:
           "Com tonalidade acinzentada, oferece uma aparência contemporânea e reduz parcialmente a transparência do vidro.",
 
-        image: "/images/services/janelas/vidro-fume.webp",
+        image: "/images/services/janelas-de-vidro/vidro-fume.webp",
 
         imageAlt: "Janela de vidro fumê instalada em residência moderna",
 
@@ -229,7 +229,7 @@ export const janelasDetail: ServiceDetail = {
         description:
           "Uma solução para ambientes que precisam de privacidade visual sem abrir mão da passagem de luz natural.",
 
-        image: "/images/services/janelas/vidro-fosco.webp",
+        image: "/images/services/janelas-de-vidro/vidro-fosco.webp",
 
         imageAlt: "Janela de banheiro com vidro fosco translúcido",
 
@@ -246,7 +246,7 @@ export const janelasDetail: ServiceDetail = {
         description:
           "Composto por lâminas de vidro unidas por uma camada intermediária que ajuda a manter os fragmentos unidos em caso de quebra.",
 
-        image: "/images/services/janelas/vidro-laminado.webp",
+        image: "/images/services/janelas-de-vidro/vidro-laminado.webp",
 
         imageAlt: "Detalhe das camadas de um vidro laminado de segurança",
 
@@ -263,7 +263,7 @@ export const janelasDetail: ServiceDetail = {
         description:
           "Escolha acabamentos que combinam com a arquitetura do seu imóvel e ferragens adequadas ao funcionamento de cada modelo.",
 
-        image: "/images/services/janelas/perfis.webp",
+        image: "/images/services/janelas-de-vidro/perfis.webp",
 
         imageAlt:
           "Detalhes dos perfis de alumínio e ferragens de uma janela de vidro",
@@ -293,7 +293,7 @@ export const janelasDetail: ServiceDetail = {
       "Investimento de acordo com seu orçamento",
     ],
 
-    image: "/images/services/janelas/custo-beneficio.webp",
+    image: "/images/services/janelas-de-vidro/custo-beneficio.webp",
 
     imageAlt:
       "Sala residencial renovada com uma ampla janela de vidro sob medida",
@@ -383,7 +383,7 @@ export const janelasDetail: ServiceDetail = {
     description:
       "Transforme seus ambientes com janelas de vidro sob medida que combinam modernidade, funcionalidade e qualidade. Solicite seu orçamento e descubra a solução ideal para seu imóvel.",
 
-    image: "/images/services/janelas/bg-cta.webp",
+    image: "/images/services/janelas-de-vidro/bg-cta.webp",
 
     buttonText: "Quero Minhas Janelas Sob Medida",
 
@@ -398,5 +398,6 @@ export const janelasDetail: ServiceDetail = {
 
     description:
       "Janelas de vidro sob medida em Belo Horizonte. Modelos de duas e quatro folhas, basculantes, maxim-ar e fixas. Solicite seu orçamento com a JP Vidraçaria.",
+    image: "/images/services/janelas-de-vidro/opengraph-image.webp",
   },
 };
