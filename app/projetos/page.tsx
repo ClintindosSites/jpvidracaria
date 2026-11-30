@@ -43,7 +43,7 @@ export default function ProjectsPage() {
         title="Nossos Projetos"
         description="Conheça nossos trabalhos e descubra como o vidro e o alumínio podem transformar seu ambiente."
         icon={Images}
-        image="/images/opengraph-projetos.webp"
+        image="/images/hero-projetos.webp"
       />
 
       <ProjectsPageSection />
