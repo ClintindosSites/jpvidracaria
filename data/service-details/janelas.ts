@@ -379,7 +379,11 @@ export const janelasDetail: ServiceDetail = {
     title: "Abra Sua Casa Para",
 
     highlight: "Mais Luz, Beleza e Conforto.",
-
+    benefits: [
+      "Mais iluminação natural",
+      "Fácil manutenção",
+      "Fabricação sob medida",
+    ],
     description:
       "Transforme seus ambientes com janelas de vidro sob medida que combinam modernidade, funcionalidade e qualidade. Solicite seu orçamento e descubra a solução ideal para seu imóvel.",
 

@@ -362,6 +362,11 @@ export const espelhosDetail: ServiceDetail = {
       "Transforme sua decoração com espelhos sob medida que combinam beleza, personalidade e sofisticação. Converse com nossa equipe e descubra a solução ideal para seu ambiente.",
 
     image: "/images/services/espelhos/bg-cta.webp",
+    benefits: [
+      "Espelhos personalizados",
+      "Acabamento de qualidade",
+      "Instalação profissional",
+    ],
 
     buttonText: "Quero Meu Espelho Sob Medida",
 

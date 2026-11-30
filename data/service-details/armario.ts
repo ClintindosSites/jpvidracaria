@@ -406,7 +406,11 @@ export const armariosDetail: ServiceDetail = {
       "Transforme sua pia com um fechamento de vidro sob medida que combina praticidade, beleza e economia. Solicite seu orçamento e descubra as possibilidades para seu ambiente.",
 
     image: "/images/services/armario-de-vidro/armarioCta.webp",
-
+    benefits: [
+      "Resistência à umidade",
+      "Excelente custo-benefício",
+      "Aproveitamento da bancada existente",
+    ],
     buttonText: "Quero Meu Armário de Vidro",
 
     whatsappMessage:

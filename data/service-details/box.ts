@@ -20,7 +20,7 @@ export const boxDetail: ServiceDetail = {
     benefits: [
       "Modelos e acabamentos personalizados",
       "Mais praticidade, segurança e elegância",
-      "Instalação profissional em Belo Horizonte",
+      "Manutenção no box instalado por 1 ano grátis",
     ],
 
     cta: "Solicitar Meu Orçamento",
@@ -135,7 +135,7 @@ export const boxDetail: ServiceDetail = {
         title: "Excelente Custo-Benefício",
 
         description:
-          "Uma solução durável que reúne funcionalidade, estética e valorização do ambiente.",
+          "Uma solução durável que reúne funcionalidade, estética com manutenção grátis por 1 ano.",
 
         icon: "wallet",
       },
@@ -225,7 +225,7 @@ export const boxDetail: ServiceDetail = {
       "Vidros e ferragens adequados ao projeto",
       "Instalação com atenção aos detalhes",
       "Durabilidade e facilidade de manutenção",
-      "Orçamento personalizado para sua necessidade",
+      "A JP Vidraçaria oferece manutenção grátis no box instalado por 1 ano",
     ],
 
     image: "/images/services/box/custo-beneficio.webp",
@@ -283,6 +283,12 @@ export const boxDetail: ServiceDetail = {
       answer:
         "Sim! A JP Vidraçaria realiza serviços em Belo Horizonte. Entre em contato pelo WhatsApp para consultar a disponibilidade de atendimento em seu endereço.",
     },
+    {
+      question: "A manutenção do box é gratuita?",
+
+      answer:
+        "A JP Vidraçaria oferece manuntenção gratuita por 1 ano em box instalado pela nossa vidraçaria. Caso seu box ja tenho sido adquirido por outro instalador e precisa de uma manutenção será necessário entrar em contato com a JP Vidraçaria para consultar valores da manutenção.",
+    },
 
     {
       question: "Como solicitar um orçamento para meu box?",
@@ -302,6 +308,11 @@ export const boxDetail: ServiceDetail = {
     image: "/images/services/box/bg-cta.webp",
 
     buttonText: "Quero Meu Box Sob Medida",
+    benefits: [
+      "Box sob medida",
+      "Instalação profissional",
+      "1 ano de manutenção gratuita",
+    ],
 
     whatsappMessage:
       "Olá! Vim pelo site da JP Vidraçaria e gostaria de solicitar um orçamento para box de banheiro sob medida.",
@@ -312,5 +323,6 @@ export const boxDetail: ServiceDetail = {
 
     description:
       "Box para banheiro sob medida em Belo Horizonte. Modelos frontais, de canto, de abrir e até o teto. Conheça as opções e solicite seu orçamento com a JP Vidraçaria.",
+    image: "/images/services/box/opengraph-image.webp",
   },
 };

@@ -407,7 +407,11 @@ export const pergoladosDetail: ServiceDetail = {
       "Aproveite bons momentos com sua família em um ambiente bonito, iluminado e protegido. Descubra como um pergolado de vidro sob medida pode transformar seu imóvel.",
 
     image: "/images/services/pergolados/bg-cta.webp",
-
+    benefits: [
+      "Proteção contra chuva",
+      "Aproveitamento da luz natural",
+      "Valorização do imóvel",
+    ],
     buttonText: "Quero Meu Pergolado de Vidro",
 
     whatsappMessage:

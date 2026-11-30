@@ -12,12 +12,6 @@ interface ServiceCTAProps {
   service: ServiceDetail;
 }
 
-const benefits = [
-  "Soluções sob medida",
-  "Instalação profissional",
-  "Atendimento personalizado",
-];
-
 export default function ServiceCTA({ service }: ServiceCTAProps) {
   const { cta, hero } = service;
 
@@ -149,7 +143,7 @@ export default function ServiceCTA({ service }: ServiceCTAProps) {
             md:gap-6
           "
         >
-          {benefits.map(benefit => (
+          {cta.benefits.map(benefit => (
             <li
               key={benefit}
               className="

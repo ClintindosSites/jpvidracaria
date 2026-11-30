@@ -69,6 +69,7 @@ export interface ServiceDetail {
     highlight?: string;
     description: string;
     image?: string;
+    benefits: string[];
     buttonText: string;
     whatsappMessage: string;
   };

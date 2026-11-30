@@ -403,7 +403,11 @@ export const esquadriasDetail: ServiceDetail = {
 
     description:
       "Da linha Suprema à linha Pesada, encontre esquadrias de alumínio que combinam qualidade, resistência e valorização do seu imóvel. Converse com nossa equipe e solicite um orçamento personalizado.",
-
+    benefits: [
+      "Alta durabilidade",
+      "Diferentes linhas e acabamentos",
+      "Projetos personalizados",
+    ],
     image: "/images/services/esquadrias/bg-cta.webp",
 
     buttonText: "Quero Orçar Minhas Esquadrias",

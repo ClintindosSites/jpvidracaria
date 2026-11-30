@@ -353,6 +353,11 @@ export const portasDetail: ServiceDetail = {
     title: "Abra as Portas Para",
 
     highlight: "Uma Nova Experiência.",
+    benefits: [
+      "Vidros de segurança",
+      "Modelos sob medida",
+      "Acabamento moderno",
+    ],
 
     description:
       "Transforme seus ambientes com portas de vidro que combinam elegância, funcionalidade e qualidade. Converse com nossa equipe e encontre a solução perfeita para seu imóvel.",
