@@ -421,5 +421,6 @@ export const pergoladosDetail: ServiceDetail = {
 
     description:
       "Pergolados e coberturas de vidro sob medida em Belo Horizonte para áreas gourmet, varandas, jardins e garagens. Solicite seu orçamento com a JP Vidraçaria.",
+    image: "/images/services/pergolados/opengraph-image.webp",
   },
 };

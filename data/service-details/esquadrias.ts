@@ -419,5 +419,6 @@ export const esquadriasDetail: ServiceDetail = {
 
     description:
       "Esquadrias de alumínio em Belo Horizonte. Linhas Suprema, Gold, Pesada e 45 para portas, janelas e projetos sob medida. Solicite seu orçamento.",
+    image: "/images/services/esquadrias/opengraph-image.webp",
   },
 };
