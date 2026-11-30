@@ -37,25 +37,31 @@ function WhatsAppFloatContent({ pathname }: WhatsAppFloatContentProps) {
   // CONTROLAR A VISIBILIDADE
 
   useEffect(() => {
-    const hero = document.getElementById("service-hero");
+    const hero = document.getElementById("page-hero");
 
-    if (!hero) return;
+    const handleScroll = () => {
+      if (hero) {
+        const heroBottom = hero.getBoundingClientRect().bottom;
 
-    const observer = new IntersectionObserver(
-      ([entry]) => {
-        setVisible(
-          !entry.isIntersecting && entry.boundingClientRect.bottom <= 0
-        );
-      },
-      {
-        threshold: 0,
+        setVisible(heroBottom <= 0);
+      } else {
+        setVisible(window.scrollY >= 300);
       }
-    );
+    };
 
-    observer.observe(hero);
+    window.addEventListener("scroll", handleScroll, {
+      passive: true,
+    });
 
-    return () => observer.disconnect();
-  }, []);
+    window.addEventListener("resize", handleScroll);
+
+    handleScroll();
+
+    return () => {
+      window.removeEventListener("scroll", handleScroll);
+      window.removeEventListener("resize", handleScroll);
+    };
+  }, [pathname]);
 
   return (
     <a
