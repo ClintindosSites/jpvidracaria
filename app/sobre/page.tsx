@@ -32,7 +32,7 @@ export const metadata: Metadata = {
 
     images: [
       {
-        url: "/images/bg-sobre.webp",
+        url: "/images/opengraph-sobre.webp",
         alt: "JP Vidraçaria em Belo Horizonte",
       },
     ],
@@ -46,7 +46,7 @@ export default function AboutPage() {
         title="Conheça a JP Vidraçaria"
         description="Transformamos ambientes com soluções em vidro e alumínio sob medida, valorizando a qualidade, a funcionalidade e cada detalhe."
         icon={Building2}
-        image="/images/bg-sobre.webp"
+        image="/images/sobreHero.webp"
       />
 
       <AboutCompany />

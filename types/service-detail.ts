@@ -58,7 +58,10 @@ export interface ServiceDetail {
     image: string;
     imageAlt: string;
   };
-
+  video?: {
+    title: string;
+    src: string;
+  };
   faq: {
     question: string;
     answer: string;

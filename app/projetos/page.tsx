@@ -27,7 +27,7 @@ export const metadata: Metadata = {
 
     images: [
       {
-        url: "/images/bg-projetos.webp",
+        url: "/images/opengraph-projetos.webp",
         width: 1200,
         height: 630,
         alt: "Projetos de vidraçaria e esquadrias de alumínio",
@@ -43,7 +43,7 @@ export default function ProjectsPage() {
         title="Nossos Projetos"
         description="Conheça nossos trabalhos e descubra como o vidro e o alumínio podem transformar seu ambiente."
         icon={Images}
-        image="/images/bg-projetos.webp"
+        image="/images/opengraph-projetos.webp"
       />
 
       <ProjectsPageSection />

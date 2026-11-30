@@ -31,7 +31,7 @@ export const metadata: Metadata = {
 
     images: [
       {
-        url: "/images/bg-servicos.webp",
+        url: "/images/opengraph-servicos.webp",
         alt: "Serviços de vidraçaria e esquadrias de alumínio",
       },
     ],
@@ -45,7 +45,7 @@ export default function ServicesPage() {
         title="Nossos Serviços"
         description="Soluções em vidro e alumínio sob medida para transformar ambientes residenciais e comerciais em Belo Horizonte."
         icon={Layers}
-        image="/images/bg-servicos.webp"
+        image="/images/hero-servicos.webp"
       />
 
       <ServicesPageSection />

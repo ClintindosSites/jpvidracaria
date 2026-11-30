@@ -134,7 +134,7 @@ export const services: Service[] = [
     description:
       "Valorize e proteja seu imóvel com guarda-corpos de vidro, guarda-corpos de inox e corrimãos personalizados para escadas, sacadas, varandas e áreas de circulação.",
 
-    image: "/images/services/guarda-corpo-card.webp",
+    image: "/images/services/guarda-corpo/guarda-corpo-card.webp",
 
     imageAlt:
       "Guarda-corpo de vidro e aço inox instalado em residência moderna",

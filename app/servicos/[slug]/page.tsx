@@ -159,6 +159,30 @@ export default async function ServicePage({ params }: ServicePageProps) {
 
       <ServiceProjects service={detail} />
 
+      {detail.video && (
+        <section className="py-12" aria-labelledby="video-servico">
+          <div className="container-site">
+            <h2
+              id="video-servico"
+              className="mb-6 text-center font-title text-2xl font-bold md:text-3xl"
+            >
+              {detail.video.title}
+            </h2>
+
+            <video
+              className="mx-auto block max-h-[70svh] max-w-full rounded-2xl bg-black"
+              controls
+              playsInline
+              preload="none"
+              aria-labelledby="video-servico"
+            >
+              <source src={detail.video.src} type="video/mp4" />
+              <a href={detail.video.src}>Abrir vídeo</a>
+            </video>
+          </div>
+        </section>
+      )}
+
       <ServiceFAQ service={detail} />
 
       <ServiceCTA service={detail} />

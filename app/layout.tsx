@@ -7,6 +7,7 @@ import { company } from "@/data/company";
 import Header from "@/components/layout/Header";
 import Footer from "@/components/layout/Footer";
 import { Suspense } from "react";
+import WhatsAppFloat from "@/components/shared/WhatsAppFloat";
 const inter = Inter({
   subsets: ["latin"],
   variable: "--font-inter",
@@ -106,6 +107,9 @@ export default function RootLayout({
         <main id="main-content">{children}</main>
 
         <Footer />
+        <Suspense fallback={null}>
+          <WhatsAppFloat />
+        </Suspense>
       </body>
     </html>
   );

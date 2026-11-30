@@ -1,5 +1,5 @@
 import Image from "next/image";
-import { Expand } from "lucide-react";
+import { Expand, Play } from "lucide-react";
 
 import type { Project } from "@/types/project";
 
@@ -18,7 +18,7 @@ export default function ProjectCard({
     <button
       type="button"
       onClick={onClick}
-      aria-label={`Ampliar imagem: ${project.title}`}
+      aria-label={`${project.video ? "Abrir vídeo" : "Ampliar imagem"}: ${project.title}`}
       className={`
         group relative block h-full w-full
         min-h-64 overflow-hidden rounded-2xl
@@ -69,7 +69,7 @@ export default function ProjectCard({
           group-hover:bg-primary
         "
       >
-        <Expand size={20} />
+        {project.video ? <Play size={20} /> : <Expand size={20} />}
       </div>
 
       {/* INFORMAÇÕES */}

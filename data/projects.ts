@@ -146,6 +146,42 @@ export const projects: Project[] = [
     imageAlt: "Guarda-corpo de vidro instalado sob medida",
     featured: true,
   },
+  {
+    id: 17,
+    title: "Corrimão de Inox em Vídeo",
+    category: "Guarda-Corpos",
+    image: "/images/projects/guarda-corpo-01.webp",
+    imageAlt: "Guarda-corpo de vidro instalado sob medida",
+    video: "/videos/corrimao-de-inox.mp4",
+    serviceSlug: "guarda-corpo-de-vidro-e-inox-em-bh",
+  },
+  {
+    id: 18,
+    title: "Box para Banheiro em Vídeo",
+    category: "Box",
+    image: "/images/projects/box-01.webp",
+    imageAlt: "Box de vidro para banheiro com acabamento moderno",
+    video: "/videos/ensinando-box.mp4",
+    serviceSlug: "box-para-banheiro-sob-medida-em-bh",
+  },
+  {
+    id: 19,
+    title: "Instalação de Pergolado de Vidro",
+    category: "Pergolados",
+    image: "/images/projects/pergolado-01.webp",
+    imageAlt: "Pergolado com estrutura e cobertura de vidro",
+    video: "/videos/instalacao-pergolado.mp4",
+    serviceSlug: "pergolados-de-vidro-sob-medida-em-bh",
+  },
+  {
+    id: 20,
+    title: "Portas e Janelas Blindex em Vídeo",
+    category: "Janelas",
+    image: "/images/projects/janela-blindex.webp",
+    imageAlt: "Janela de vidro com sistema de abertura em alumínio",
+    video: "/videos/portas-janelas-blindex.mp4",
+    serviceSlug: "janelas-de-vidro-sob-medida-em-bh",
+  },
 ];
 
 export const projectCategories = [

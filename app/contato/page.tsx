@@ -24,6 +24,12 @@ export const metadata: Metadata = {
       "Solicite seu orçamento personalizado de vidros e esquadrias de alumínio em Belo Horizonte.",
 
     type: "website",
+    images: [
+      {
+        url: "/images/opengraph-contato.webp",
+        alt: "JP Vidraçaria em Belo Horizonte",
+      },
+    ],
   },
 };
 
@@ -34,7 +40,7 @@ export default function ContactPage() {
         title="Entre em Contato"
         description="Estamos prontos para ajudar você a transformar seu ambiente com soluções em vidro e alumínio sob medida."
         icon={MessagesSquare}
-        image="/images/bg-orcamento.webp"
+        image="/images/hero-contato.webp"
       />
 
       <ContactSection />

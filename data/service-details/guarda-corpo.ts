@@ -2,6 +2,10 @@ import type { ServiceDetail } from "@/types/service-detail";
 
 export const guardaCorpoDetail: ServiceDetail = {
   slug: "guarda-corpo-de-vidro-e-inox-em-bh",
+  video: {
+    title: "Veja o corrimão de inox de perto",
+    src: "/videos/corrimao-de-inox.mp4",
+  },
 
   hero: {
     badge: "Guarda-corpos e corrimãos em Belo Horizonte",

@@ -22,6 +22,7 @@ export default function PageHero({
         relative isolate overflow-hidden
         bg-secondary py-12 md:py-20
       "
+      id="service-hero"
     >
       {/* BACKGROUND OPCIONAL */}
 

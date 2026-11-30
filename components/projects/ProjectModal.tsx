@@ -90,13 +90,26 @@ export default function ProjectModal({ project, onClose }: ProjectModalProps) {
               md:h-[60dvh]
             "
           >
-            <Image
-              src={project.image}
-              alt={project.imageAlt}
-              fill
-              sizes="(max-width: 1024px) 94vw, 1024px"
-              className="object-contain"
-            />
+            {project.video ? (
+              <video
+                key={project.id}
+                src={project.video}
+                poster={project.image}
+                controls
+                playsInline
+                preload="none"
+                aria-label={project.title}
+                className="block h-full w-full bg-black object-contain"
+              />
+            ) : (
+              <Image
+                src={project.image}
+                alt={project.imageAlt}
+                fill
+                sizes="(max-width: 1024px) 94vw, 1024px"
+                className="object-contain"
+              />
+            )}
           </div>
 
           {/* CONTEÚDO */}

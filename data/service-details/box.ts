@@ -2,6 +2,11 @@ import type { ServiceDetail } from "@/types/service-detail";
 
 export const boxDetail: ServiceDetail = {
   slug: "box-para-banheiro-sob-medida-em-bh",
+  video: {
+    title:
+      "Veja a JP Vidraçaria ensinando a nova guarda a instalar box de banheiro",
+    src: "/videos/ensinando-box.mp4",
+  },
 
   hero: {
     badge: "Box para banheiro em Belo Horizonte",

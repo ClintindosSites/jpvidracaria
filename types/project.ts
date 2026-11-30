@@ -6,4 +6,5 @@ export interface Project {
   imageAlt: string;
   featured?: boolean;
   serviceSlug?: string;
+  video?: string;
 }

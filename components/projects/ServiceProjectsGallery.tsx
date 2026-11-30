@@ -3,7 +3,7 @@
 import { useState } from "react";
 import Image from "next/image";
 
-import { Maximize2 } from "lucide-react";
+import { Maximize2, Play } from "lucide-react";
 
 import type { Project } from "@/types/project";
 
@@ -39,7 +39,7 @@ export default function ServiceProjectsGallery({
               key={project.id}
               type="button"
               onClick={() => setSelectedProject(project)}
-              aria-label={`Ampliar fotografia: ${project.title}`}
+              aria-label={`${project.video ? "Abrir vídeo" : "Ampliar fotografia"}: ${project.title}`}
               className={`
                 group relative min-w-0
                 cursor-zoom-in overflow-hidden
@@ -106,7 +106,7 @@ export default function ServiceProjectsGallery({
                   md:size-11
                 "
               >
-                <Maximize2 size={18} />
+                {project.video ? <Play size={18} /> : <Maximize2 size={18} />}
               </div>
             </button>
           );
