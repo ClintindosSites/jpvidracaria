@@ -9,6 +9,7 @@ import {
   Layers,
   ArrowRight,
   PanelsTopLeft,
+  Fence,
   type LucideIcon,
 } from "lucide-react";
 
@@ -21,6 +22,7 @@ const icons: Record<string, LucideIcon> = {
   window: Grid2X2,
   layers: Layers,
   pergola: PanelsTopLeft,
+  railing: Fence,
 };
 
 interface ServiceCardProps {

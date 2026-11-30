@@ -123,6 +123,31 @@ export const services: Service[] = [
         "Fechamento de pia e armários de vidro sob medida em Belo Horizonte. Solicite seu orçamento com a JP Vidraçaria.",
     },
   },
+  {
+    slug: "guarda-corpo-de-vidro-e-inox-em-bh",
+
+    title: "Guarda-Corpos e Corrimãos",
+
+    shortDescription:
+      "Segurança e sofisticação com guarda-corpos de vidro, inox e corrimãos sob medida.",
+
+    description:
+      "Valorize e proteja seu imóvel com guarda-corpos de vidro, guarda-corpos de inox e corrimãos personalizados para escadas, sacadas, varandas e áreas de circulação.",
+
+    image: "/images/services/guarda-corpo-card.webp",
+
+    imageAlt:
+      "Guarda-corpo de vidro e aço inox instalado em residência moderna",
+
+    icon: "railing",
+
+    seo: {
+      title: "Guarda-Corpo de Vidro e Inox em BH",
+
+      description:
+        "Guarda-corpos de vidro, inox e corrimãos sob medida em Belo Horizonte. Solicite seu orçamento com a JP Vidraçaria.",
+    },
+  },
 ];
 
 export function getServiceBySlug(slug: string) {

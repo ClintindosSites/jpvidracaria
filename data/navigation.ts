@@ -27,6 +27,10 @@ export const serviceLinks = [
     label: "Armários de Vidro",
     href: "/servicos/armarios-de-vidro-sob-medida-em-bh",
   },
+  {
+    label: "Guarda-Corpos e Corrimãos",
+    href: "/servicos/guarda-corpo-de-vidro-e-inox-em-bh",
+  },
 ];
 
 export const navigationLinks = [

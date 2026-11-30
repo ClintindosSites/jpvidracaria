@@ -7,6 +7,7 @@ import { janelasDetail } from "./janelas";
 import { esquadriasDetail } from "./esquadrias";
 import { pergoladosDetail } from "./pergolados";
 import { armariosDetail } from "./armario";
+import { guardaCorpoDetail } from "./guarda-corpo";
 
 export const serviceDetails: ServiceDetail[] = [
   boxDetail,
@@ -16,6 +17,7 @@ export const serviceDetails: ServiceDetail[] = [
   esquadriasDetail,
   pergoladosDetail,
   armariosDetail,
+  guardaCorpoDetail,
 ];
 
 export function getServiceDetailBySlug(
