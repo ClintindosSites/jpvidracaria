@@ -15,7 +15,7 @@ export const esquadriasDetail: ServiceDetail = {
     description:
       "Transforme seu projeto com esquadrias que combinam resistência, modernidade e acabamento de qualidade. Trabalhamos com as linhas Suprema, Gold, Pesada e 45 para atender diferentes necessidades e orçamentos.",
 
-    image: "/images/services/esquadrias.webp",
+    image: "/images/services/esquadrias/hero.webp",
 
     imageAlt:
       "Residência moderna com esquadrias de alumínio preto e grandes painéis de vidro",

@@ -38,11 +38,16 @@ export default function ServiceMaterialCard({
             src={material.image}
             alt={material.imageAlt || material.title}
             fill
+            sizes="
+    (max-width: 639px) 35vw,
+    (max-width: 1023px) 40vw,
+    20vw
+  "
             className="
-              object-cover
-              transition-transform duration-500
-              group-hover:scale-105
-            "
+    object-cover
+    transition-transform duration-500
+    group-hover:scale-105
+  "
           />
         ) : (
           <div
