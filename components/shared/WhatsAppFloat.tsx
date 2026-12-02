@@ -29,7 +29,7 @@ function WhatsAppFloatContent({ pathname }: WhatsAppFloatContentProps) {
   // PERSONALIZAR A MENSAGEM
 
   const message = service
-    ? `Olá! Vim pelo site da JP Vidraçaria e gostaria de solicitar um orçamento para ${service.title}.`
+    ? `Olá! Vim pelo site da JP Vidros e gostaria de solicitar um orçamento para ${service.title}.`
     : company.defaultMessage;
 
   const whatsappLink = `https://wa.me/${company.whatsapp}?text=${encodeURIComponent(message)}`;

@@ -7,7 +7,7 @@ export default function AboutDifferentials() {
       <div className="container-site">
         <SectionHeading
           badge="Nossos diferenciais"
-          title="Por Que Escolher a JP Vidraçaria?"
+          title="Por Que Escolher a JP Vidros?"
           description="Cuidado em cada etapa, desde o primeiro atendimento até o acabamento do seu projeto."
           className="mb-10"
         />

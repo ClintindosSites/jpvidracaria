@@ -13,7 +13,7 @@ export const metadata: Metadata = {
   title: "Política de Privacidade",
 
   description:
-    "Conheça a Política de Privacidade da JP Vidraçaria e saiba como tratamos seus dados pessoais, cookies e informações de atendimento.",
+    "Conheça a Política de Privacidade da JP Vidros e saiba como tratamos seus dados pessoais, cookies e informações de atendimento.",
 
   alternates: {
     canonical: "/politica-de-privacidade",
@@ -234,7 +234,7 @@ export default function PrivacyPolicyPage() {
                 <WhatsAppButton
                   variant="primary"
                   text="Entrar em contato"
-                  message="Olá! Gostaria de esclarecer uma dúvida relacionada à Política de Privacidade da JP Vidraçaria."
+                  message="Olá! Gostaria de esclarecer uma dúvida relacionada à Política de Privacidade da JP Vidros."
                   className="mt-3 w-full sm:w-fit"
                 />
               </div>

@@ -15,7 +15,7 @@ export const metadata: Metadata = {
   title: "Serviços de Vidraçaria em Belo Horizonte",
 
   description:
-    "Conheça os serviços da JP Vidraçaria em BH: box para banheiro, espelhos sob medida, portas e janelas de vidro, esquadrias de alumínio e pergolados. Solicite seu orçamento.",
+    "Conheça os serviços da JP Vidros em BH: box para banheiro, espelhos sob medida, portas e janelas de vidro, esquadrias de alumínio e pergolados. Solicite seu orçamento.",
 
   alternates: {
     canonical: "/servicos",

@@ -3,7 +3,7 @@ import { serviceBenefits } from "@/data/service-benefits";
 export default function ServiceBenefitsBar() {
   return (
     <section
-      aria-label="Diferenciais da JP Vidraçaria"
+      aria-label="Diferenciais da JP Vidros"
       className="
         relative isolate overflow-hidden
         bg-primary py-6 lg:py-8

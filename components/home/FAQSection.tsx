@@ -97,7 +97,7 @@ export default function FAQSection() {
               <WhatsAppButton
                 variant="secondary"
                 text="Fale com nossa equipe"
-                message="Olá! Vim pelo site da JP Vidraçaria e gostaria de esclarecer algumas dúvidas sobre meu projeto."
+                message="Olá! Vim pelo site da JP Vidros e gostaria de esclarecer algumas dúvidas sobre meu projeto."
                 className="mt-2 w-full"
               />
             </div>

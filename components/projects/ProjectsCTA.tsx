@@ -66,7 +66,7 @@ export default function ProjectsCTA() {
             md:text-lg
           "
         >
-          Gostou de algum dos nossos trabalhos? Conte com a JP Vidraçaria para
+          Gostou de algum dos nossos trabalhos? Conte com a JP Vidros para
           desenvolver uma solução personalizada que valorize seu ambiente.
         </p>
 
@@ -110,7 +110,7 @@ export default function ProjectsCTA() {
           <WhatsAppButton
             variant="secondary"
             text="Solicitar meu orçamento"
-            message="Olá! Estava visualizando os projetos da JP Vidraçaria e gostaria de solicitar um orçamento."
+            message="Olá! Estava visualizando os projetos da JP Vidros e gostaria de solicitar um orçamento."
             className="w-full sm:w-auto"
           />
 

@@ -149,7 +149,7 @@ export default function ProjectModal({ project, onClose }: ProjectModalProps) {
             <WhatsAppButton
               variant="secondary"
               text="Quero um projeto assim"
-              message={`Olá! Vi o projeto de ${project.title} no site da JP Vidraçaria e gostaria de solicitar um orçamento semelhante.`}
+              message={`Olá! Vi o projeto de ${project.title} no site da JP Vidros e gostaria de solicitar um orçamento semelhante.`}
               className="shrink-0"
             />
           </div>

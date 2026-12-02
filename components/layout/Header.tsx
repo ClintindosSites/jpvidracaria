@@ -131,7 +131,7 @@ function HeaderContent({ pathname }: HeaderContentProps) {
         <Link
           href="/"
           onClick={closeMenus}
-          aria-label="JP Vidraçaria - Página inicial"
+          aria-label="JP Vidros - Página inicial"
           className="relative block shrink-0"
         >
           <Image

@@ -108,7 +108,7 @@ export default function ServiceDetailCard({ service }: ServiceDetailCardProps) {
         <div className="mt-1 border-t border-secondary/10 pt-4">
           <WhatsAppButton
             text="Solicitar orçamento"
-            message={`Olá! Vim pelo site da JP Vidraçaria e gostaria de solicitar um orçamento para ${service.title}.`}
+            message={`Olá! Vim pelo site da JP Vidros e gostaria de solicitar um orçamento para ${service.title}.`}
             className="w-full"
             showArrow={false}
           />

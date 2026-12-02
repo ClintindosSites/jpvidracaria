@@ -287,7 +287,7 @@ export const portasDetail: ServiceDetail = {
       question: "Quanto custa uma porta de vidro sob medida em BH?",
 
       answer:
-        "O valor depende das dimensões, do modelo de abertura, do tipo de vidro e das ferragens escolhidas. Solicite um orçamento personalizado com a JP Vidraçaria para conhecer as melhores opções para seu projeto.",
+        "O valor depende das dimensões, do modelo de abertura, do tipo de vidro e das ferragens escolhidas. Solicite um orçamento personalizado com a JP Vidros para conhecer as melhores opções para seu projeto.",
     },
 
     {
@@ -333,7 +333,7 @@ export const portasDetail: ServiceDetail = {
     },
 
     {
-      question: "A JP Vidraçaria realiza a instalação das portas?",
+      question: "A JP Vidros realiza a instalação das portas?",
 
       answer:
         "Sim! Trabalhamos com soluções sob medida e instalação profissional em Belo Horizonte. Entre em contato para consultar as condições de atendimento em seu endereço.",
@@ -367,7 +367,7 @@ export const portasDetail: ServiceDetail = {
     buttonText: "Quero Minha Porta de Vidro",
 
     whatsappMessage:
-      "Olá! Vim pelo site da JP Vidraçaria e gostaria de solicitar um orçamento para portas de vidro sob medida.",
+      "Olá! Vim pelo site da JP Vidros e gostaria de solicitar um orçamento para portas de vidro sob medida.",
   },
 
   // SEO
@@ -376,7 +376,7 @@ export const portasDetail: ServiceDetail = {
     title: "Portas de Vidro Sob Medida em BH",
 
     description:
-      "Portas de vidro sob medida em Belo Horizonte. Modelos Slide Door, pivotantes e de correr com instalação profissional. Solicite seu orçamento com a JP Vidraçaria.",
+      "Portas de vidro sob medida em Belo Horizonte. Modelos Slide Door, pivotantes e de correr com instalação profissional. Solicite seu orçamento com a JP Vidros.",
     image: "/images/services/portas-de-vidro/opengraph-image.webp",
   },
 };

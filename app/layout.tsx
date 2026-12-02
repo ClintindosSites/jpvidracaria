@@ -26,8 +26,8 @@ export const metadata: Metadata = {
   ),
 
   title: {
-    default: "Vidraçaria em BH | JP Vidraçaria",
-    template: "%s | JP Vidraçaria",
+    default: "Vidraçaria em BH | JP Vidros",
+    template: "%s | JP Vidros",
   },
 
   description:
@@ -59,17 +59,17 @@ export const metadata: Metadata = {
 
     siteName: company.name,
 
-    title: "JP Vidraçaria | Vidraçaria em Belo Horizonte",
+    title: "JP Vidros | Vidraçaria em Belo Horizonte",
 
     description:
-      "Soluções em vidros e esquadrias de alumínio sob medida. Transforme seu ambiente com a JP Vidraçaria.",
+      "Soluções em vidros e esquadrias de alumínio sob medida. Transforme seu ambiente com a JP Vidros.",
 
     images: [
       {
         url: "/images/opengraph-image.webp",
         width: 1200,
         height: 630,
-        alt: "JP Vidraçaria - Vidros e esquadrias sob medida em Belo Horizonte",
+        alt: "JP Vidros - Vidros e esquadrias sob medida em Belo Horizonte",
       },
     ],
   },
@@ -77,7 +77,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
 
-    title: "JP Vidraçaria | Vidraçaria em Belo Horizonte",
+    title: "JP Vidros | Vidraçaria em Belo Horizonte",
 
     description:
       "Soluções em vidros e esquadrias de alumínio sob medida em Belo Horizonte.",

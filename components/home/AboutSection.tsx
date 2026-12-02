@@ -109,7 +109,7 @@ export default function AboutSection() {
                   font-extrabold text-white
                 "
               >
-                JP Vidraçaria
+                JP Vidros
               </span>
 
               <p className="mt-1 text-sm text-white/90">
@@ -160,7 +160,7 @@ export default function AboutSection() {
                 md:text-sm
               "
             >
-              Conheça a JP Vidraçaria
+              Conheça a JP Vidros
             </span>
           </div>
 
@@ -179,9 +179,9 @@ export default function AboutSection() {
               text-secondary/85 md:text-lg
             "
           >
-            A <strong>JP Vidraçaria</strong> é especializada em soluções em
-            vidro e esquadrias de alumínio sob medida em Belo Horizonte,
-            atendendo projetos residenciais e comerciais.
+            A <strong>JP Vidros</strong> é especializada em soluções em vidro e
+            esquadrias de alumínio sob medida em Belo Horizonte, atendendo
+            projetos residenciais e comerciais.
           </p>
 
           <p
@@ -253,7 +253,7 @@ export default function AboutSection() {
             <WhatsAppButton
               variant="secondary"
               text="Converse com nossa equipe"
-              message="Olá! Conheci a JP Vidraçaria pelo site e gostaria de conversar sobre meu projeto."
+              message="Olá! Conheci a JP Vidros pelo site e gostaria de conversar sobre meu projeto."
               className="w-full sm:w-auto"
             />
 

@@ -85,7 +85,7 @@ export default function AboutCTA() {
           "
         >
           Seja para renovar seu banheiro, modernizar sua fachada ou desenvolver
-          um projeto personalizado, conte com a JP Vidraçaria para encontrar a
+          um projeto personalizado, conte com a JP Vidros para encontrar a
           solução ideal.
         </p>
 

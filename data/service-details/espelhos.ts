@@ -337,10 +337,10 @@ export const espelhosDetail: ServiceDetail = {
     },
 
     {
-      question: "A JP Vidraçaria realiza a instalação dos espelhos?",
+      question: "A JP Vidros realiza a instalação dos espelhos?",
 
       answer:
-        "Sim! A JP Vidraçaria oferece soluções sob medida com instalação profissional. Entre em contato para consultar as condições de atendimento em seu endereço.",
+        "Sim! A JP Vidros oferece soluções sob medida com instalação profissional. Entre em contato para consultar as condições de atendimento em seu endereço.",
     },
 
     {
@@ -371,7 +371,7 @@ export const espelhosDetail: ServiceDetail = {
     buttonText: "Quero Meu Espelho Sob Medida",
 
     whatsappMessage:
-      "Olá! Vim pelo site da JP Vidraçaria e gostaria de solicitar um orçamento para espelhos sob medida.",
+      "Olá! Vim pelo site da JP Vidros e gostaria de solicitar um orçamento para espelhos sob medida.",
   },
 
   // SEO

@@ -18,7 +18,7 @@ export default function ReviewsSection() {
         <SectionHeading
           badge="Avaliações de clientes"
           title="A Satisfação de Quem Confia em Nosso Trabalho"
-          description="Conheça a experiência de clientes que escolheram a JP Vidraçaria para transformar seus ambientes."
+          description="Conheça a experiência de clientes que escolheram a JP Vidros para transformar seus ambientes."
           className="mb-8 md:mb-12"
         />
 
@@ -81,7 +81,7 @@ export default function ReviewsSection() {
           <WhatsAppButton
             variant="secondary"
             text="Solicitar meu orçamento"
-            message="Olá! Gostaria de solicitar um orçamento para um projeto com a JP Vidraçaria."
+            message="Olá! Gostaria de solicitar um orçamento para um projeto com a JP Vidros."
             className="w-full sm:w-auto"
           />
         </div>

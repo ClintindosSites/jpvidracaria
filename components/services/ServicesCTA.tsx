@@ -85,7 +85,7 @@ export default function ServicesCTA() {
             md:text-lg
           "
         >
-          Conte com a JP Vidraçaria para desenvolver seu projeto em vidro ou
+          Conte com a JP Vidros para desenvolver seu projeto em vidro ou
           alumínio sob medida. Converse com nossa equipe e descubra a solução
           ideal para seu ambiente.
         </p>

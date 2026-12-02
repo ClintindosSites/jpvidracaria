@@ -329,7 +329,7 @@ export const pergoladosDetail: ServiceDetail = {
       question: "Quanto custa um pergolado de vidro em Belo Horizonte?",
 
       answer:
-        "O valor depende das dimensões da cobertura, do tipo de vidro, da estrutura, dos acabamentos e das condições de instalação. Solicite um orçamento personalizado com a JP Vidraçaria para conhecer as melhores opções para seu espaço.",
+        "O valor depende das dimensões da cobertura, do tipo de vidro, da estrutura, dos acabamentos e das condições de instalação. Solicite um orçamento personalizado com a JP Vidros para conhecer as melhores opções para seu espaço.",
     },
 
     {
@@ -382,7 +382,7 @@ export const pergoladosDetail: ServiceDetail = {
     },
 
     {
-      question: "A JP Vidraçaria instala pergolados em Belo Horizonte?",
+      question: "A JP Vidros instala pergolados em Belo Horizonte?",
 
       answer:
         "Sim! Trabalhamos com soluções sob medida em Belo Horizonte. Entre em contato para consultar as condições de atendimento e as possibilidades para seu imóvel.",
@@ -415,7 +415,7 @@ export const pergoladosDetail: ServiceDetail = {
     buttonText: "Quero Meu Pergolado de Vidro",
 
     whatsappMessage:
-      "Olá! Vim pelo site da JP Vidraçaria e gostaria de solicitar um orçamento para pergolado ou cobertura de vidro sob medida.",
+      "Olá! Vim pelo site da JP Vidros e gostaria de solicitar um orçamento para pergolado ou cobertura de vidro sob medida.",
   },
 
   // SEO
@@ -424,7 +424,7 @@ export const pergoladosDetail: ServiceDetail = {
     title: "Pergolados e Coberturas de Vidro em BH",
 
     description:
-      "Pergolados e coberturas de vidro sob medida em Belo Horizonte para áreas gourmet, varandas, jardins e garagens. Solicite seu orçamento com a JP Vidraçaria.",
+      "Pergolados e coberturas de vidro sob medida em Belo Horizonte para áreas gourmet, varandas, jardins e garagens. Solicite seu orçamento com a JP Vidros.",
     image: "/images/services/pergolados/opengraph-image.webp",
   },
 };

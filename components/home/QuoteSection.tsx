@@ -110,8 +110,8 @@ export default function QuoteSection() {
             "
           >
             Transforme seu imóvel com soluções em vidro e alumínio desenvolvidas
-            especialmente para seu ambiente. Conte com a JP Vidraçaria para
-            tirar seu projeto do papel.
+            especialmente para seu ambiente. Conte com a JP Vidros para tirar
+            seu projeto do papel.
           </p>
 
           {/* BENEFÍCIOS */}
@@ -146,7 +146,7 @@ export default function QuoteSection() {
           >
             <a
               href={`https://wa.me/${company.whatsapp}?text=${encodeURIComponent(
-                "Olá! Vim pelo site da JP Vidraçaria e gostaria de solicitar um orçamento."
+                "Olá! Vim pelo site da JP Vidros e gostaria de solicitar um orçamento."
               )}`}
               target="_blank"
               rel="noopener noreferrer"

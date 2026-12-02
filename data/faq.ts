@@ -4,17 +4,17 @@ export const homeFAQs: FAQ[] = [
   {
     question: "Quanto custa um serviço de vidraçaria em BH?",
     answer:
-      "O valor depende do tipo de serviço, das dimensões, dos materiais e dos acabamentos escolhidos. A JP Vidraçaria trabalha com projetos sob medida. Entre em contato pelo WhatsApp para solicitar um orçamento personalizado.",
+      "O valor depende do tipo de serviço, das dimensões, dos materiais e dos acabamentos escolhidos. A JP Vidros trabalha com projetos sob medida. Entre em contato pelo WhatsApp para solicitar um orçamento personalizado.",
   },
   {
-    question: "Quais serviços a JP Vidraçaria oferece?",
+    question: "Quais serviços a JP Vidros oferece?",
     answer:
       "Trabalhamos com box para banheiro, espelhos sob medida, portas e janelas de vidro, esquadrias de alumínio e pergolados de vidro para projetos residenciais e comerciais.",
   },
   {
     question: "Vocês atendem em toda Belo Horizonte?",
     answer:
-      "A JP Vidraçaria está localizada em Belo Horizonte. Entre em contato com nossa equipe e informe seu bairro para consultar a disponibilidade de atendimento na sua região.",
+      "A JP Vidros está localizada em Belo Horizonte. Entre em contato com nossa equipe e informe seu bairro para consultar a disponibilidade de atendimento na sua região.",
   },
   {
     question: "Vocês trabalham com vidro temperado Blindex?",
@@ -37,7 +37,7 @@ export const homeFAQs: FAQ[] = [
       "O prazo varia conforme o tipo de serviço, a disponibilidade dos materiais e a complexidade do projeto. A previsão será informada durante a elaboração da proposta comercial.",
   },
   {
-    question: "Como solicitar um orçamento com a JP Vidraçaria?",
+    question: "Como solicitar um orçamento com a JP Vidros?",
     answer:
       "Basta entrar em contato pelo WhatsApp, informar o serviço desejado, o bairro onde será realizada a instalação e, se possível, enviar fotos e medidas aproximadas do ambiente.",
   },

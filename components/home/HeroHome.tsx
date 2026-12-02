@@ -172,7 +172,7 @@ export default function HeroHome() {
             >
               <WhatsAppButton
                 text="Solicitar Orçamento"
-                message="Olá! Vim pelo site da JP Vidraçaria e gostaria de solicitar um orçamento para meu projeto."
+                message="Olá! Vim pelo site da JP Vidros e gostaria de solicitar um orçamento para meu projeto."
                 variant="primary"
                 className="w-full sm:w-auto"
               />

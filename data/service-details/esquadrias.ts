@@ -303,7 +303,7 @@ export const esquadriasDetail: ServiceDetail = {
     title: "Invista na Esquadria Certa, Sem Gastar Além do Necessário",
 
     description:
-      "Nem sempre a esquadria mais cara é a melhor escolha para sua obra. O verdadeiro custo-benefício está em selecionar a linha de alumínio adequada às dimensões, ao uso e às características do imóvel. Na JP Vidraçaria, ajudamos você a encontrar uma solução que combina qualidade, acabamento e investimento inteligente.",
+      "Nem sempre a esquadria mais cara é a melhor escolha para sua obra. O verdadeiro custo-benefício está em selecionar a linha de alumínio adequada às dimensões, ao uso e às características do imóvel. Na JP Vidros, ajudamos você a encontrar uma solução que combina qualidade, acabamento e investimento inteligente.",
 
     items: [
       "Escolha da linha adequada ao seu projeto",
@@ -327,7 +327,7 @@ export const esquadriasDetail: ServiceDetail = {
       question: "Quanto custa uma esquadria de alumínio sob medida em BH?",
 
       answer:
-        "O valor depende das dimensões, da linha de alumínio, do modelo de abertura, dos vidros e dos acabamentos escolhidos. Solicite um orçamento personalizado com a JP Vidraçaria para conhecer as melhores opções para sua obra.",
+        "O valor depende das dimensões, da linha de alumínio, do modelo de abertura, dos vidros e dos acabamentos escolhidos. Solicite um orçamento personalizado com a JP Vidros para conhecer as melhores opções para sua obra.",
     },
 
     {
@@ -380,7 +380,7 @@ export const esquadriasDetail: ServiceDetail = {
     },
 
     {
-      question: "A JP Vidraçaria atende construções e reformas?",
+      question: "A JP Vidros atende construções e reformas?",
 
       answer:
         "Sim! Desenvolvemos soluções sob medida para construções, reformas e substituição de esquadrias existentes, considerando as características de cada imóvel.",
@@ -413,7 +413,7 @@ export const esquadriasDetail: ServiceDetail = {
     buttonText: "Quero Orçar Minhas Esquadrias",
 
     whatsappMessage:
-      "Olá! Vim pelo site da JP Vidraçaria e gostaria de solicitar um orçamento para esquadrias de alumínio sob medida.",
+      "Olá! Vim pelo site da JP Vidros e gostaria de solicitar um orçamento para esquadrias de alumínio sob medida.",
   },
 
   // SEO

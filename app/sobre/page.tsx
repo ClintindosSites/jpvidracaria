@@ -16,7 +16,7 @@ export const metadata: Metadata = {
   title: "Sobre Nós | Vidraçaria em Belo Horizonte",
 
   description:
-    "Conheça a JP Vidraçaria, empresa de Belo Horizonte especializada em soluções sob medida em vidros, espelhos, box para banheiro e esquadrias de alumínio.",
+    "Conheça a JP Vidros, vidraçaria em Belo Horizonte especializada em soluções sob medida em vidros, espelhos, box para banheiro e esquadrias de alumínio.",
 
   alternates: {
     canonical: "/sobre",
@@ -33,7 +33,7 @@ export const metadata: Metadata = {
     images: [
       {
         url: "/images/opengraph-sobre.webp",
-        alt: "JP Vidraçaria em Belo Horizonte",
+        alt: "JP Vidros em Belo Horizonte",
       },
     ],
   },
@@ -43,7 +43,7 @@ export default function AboutPage() {
   return (
     <>
       <PageHero
-        title="Conheça a JP Vidraçaria"
+        title="Conheça a JP Vidros"
         description="Transformamos ambientes com soluções em vidro e alumínio sob medida, valorizando a qualidade, a funcionalidade e cada detalhe."
         icon={Building2}
         image="/images/sobreHero.webp"

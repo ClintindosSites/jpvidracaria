@@ -4,7 +4,7 @@ export const boxDetail: ServiceDetail = {
   slug: "box-para-banheiro-sob-medida-em-bh",
   video: {
     title:
-      "Veja a JP Vidraçaria ensinando a nova guarda a instalar box de banheiro",
+      "Veja a JP Vidros ensinando a nova guarda a instalar box de banheiro",
     src: "/videos/ensinando-box.mp4",
   },
 
@@ -223,14 +223,14 @@ export const boxDetail: ServiceDetail = {
     title: "O Melhor Investimento Para Seu Banheiro",
 
     description:
-      "Um box de qualidade vai muito além da beleza. Medidas precisas, materiais adequados e uma instalação bem executada ajudam a evitar vazamentos, problemas no funcionamento e gastos desnecessários com manutenção. Com a JP Vidraçaria, você encontra uma solução que combina qualidade, acabamento e um investimento adequado ao seu orçamento.",
+      "Um box de qualidade vai muito além da beleza. Medidas precisas, materiais adequados e uma instalação bem executada ajudam a evitar vazamentos, problemas no funcionamento e gastos desnecessários com manutenção. Com a JP Vidros, você encontra uma solução que combina qualidade, acabamento e um investimento adequado ao seu orçamento.",
 
     items: [
       "Box personalizado para seu espaço",
       "Vidros e ferragens adequados ao projeto",
       "Instalação com atenção aos detalhes",
       "Durabilidade e facilidade de manutenção",
-      "A JP Vidraçaria oferece manutenção grátis no box instalado por 1 ano",
+      "A JP Vidros oferece manutenção grátis no box instalado por 1 ano",
     ],
 
     image: "/images/services/box/custo-beneficio.webp",
@@ -244,7 +244,7 @@ export const boxDetail: ServiceDetail = {
       question: "Quanto custa um box para banheiro sob medida em BH?",
 
       answer:
-        "O valor depende das dimensões do banheiro, do modelo escolhido, do tipo de vidro e dos acabamentos. A JP Vidraçaria oferece orçamentos personalizados para ajudar você a encontrar uma solução adequada ao seu espaço e orçamento.",
+        "O valor depende das dimensões do banheiro, do modelo escolhido, do tipo de vidro e dos acabamentos. A JP Vidros oferece orçamentos personalizados para ajudar você a encontrar uma solução adequada ao seu espaço e orçamento.",
     },
 
     {
@@ -283,16 +283,16 @@ export const boxDetail: ServiceDetail = {
     },
 
     {
-      question: "A JP Vidraçaria atende em Belo Horizonte?",
+      question: "A JP Vidros atende em Belo Horizonte?",
 
       answer:
-        "Sim! A JP Vidraçaria realiza serviços em Belo Horizonte. Entre em contato pelo WhatsApp para consultar a disponibilidade de atendimento em seu endereço.",
+        "Sim! A JP Vidros realiza serviços em Belo Horizonte. Entre em contato pelo WhatsApp para consultar a disponibilidade de atendimento em seu endereço.",
     },
     {
       question: "A manutenção do box é gratuita?",
 
       answer:
-        "A JP Vidraçaria oferece manuntenção gratuita por 1 ano em box instalado pela nossa vidraçaria. Caso seu box ja tenho sido adquirido por outro instalador e precisa de uma manutenção será necessário entrar em contato com a JP Vidraçaria para consultar valores da manutenção.",
+        "A JP Vidros oferece manuntenção gratuita por 1 ano em box instalado pela nossa vidraçaria. Caso seu box ja tenho sido adquirido por outro instalador e precisa de uma manutenção será necessário entrar em contato com a JP Vidros para consultar valores da manutenção.",
     },
 
     {
@@ -320,14 +320,14 @@ export const boxDetail: ServiceDetail = {
     ],
 
     whatsappMessage:
-      "Olá! Vim pelo site da JP Vidraçaria e gostaria de solicitar um orçamento para box de banheiro sob medida.",
+      "Olá! Vim pelo site da JP Vidros e gostaria de solicitar um orçamento para box de banheiro sob medida.",
   },
 
   seo: {
     title: "Box para Banheiro em BH Sob Medida",
 
     description:
-      "Box para banheiro sob medida em Belo Horizonte. Modelos frontais, de canto, de abrir e até o teto. Conheça as opções e solicite seu orçamento com a JP Vidraçaria.",
+      "Box para banheiro sob medida em Belo Horizonte. Modelos frontais, de canto, de abrir e até o teto. Conheça as opções e solicite seu orçamento com a JP Vidros.",
     image: "/images/services/box/opengraph-image.webp",
   },
 };

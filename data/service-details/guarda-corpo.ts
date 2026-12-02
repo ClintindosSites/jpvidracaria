@@ -15,7 +15,7 @@ export const guardaCorpoDetail: ServiceDetail = {
     highlight: "Guarda-Corpos de Vidro e Inox",
 
     description:
-      "Proteja e valorize seu imóvel com guarda-corpos de vidro, guarda-corpos de inox e corrimãos sob medida. A JP Vidraçaria oferece soluções personalizadas para escadas, sacadas, varandas e diferentes ambientes residenciais e comerciais.",
+      "Proteja e valorize seu imóvel com guarda-corpos de vidro, guarda-corpos de inox e corrimãos sob medida. A JP Vidros oferece soluções personalizadas para escadas, sacadas, varandas e diferentes ambientes residenciais e comerciais.",
 
     image: "/images/services/guarda-corpo/hero.webp",
 
@@ -289,7 +289,7 @@ export const guardaCorpoDetail: ServiceDetail = {
     title: "Invista na Segurança e na Valorização do Seu Patrimônio",
 
     description:
-      "Escolher um guarda-corpo vai muito além de comparar preços. A qualidade dos materiais, o dimensionamento correto e a instalação adequada são fundamentais para a segurança e a durabilidade do conjunto. Com a JP Vidraçaria, você encontra soluções em vidro e inox planejadas para as necessidades do seu imóvel e do seu orçamento.",
+      "Escolher um guarda-corpo vai muito além de comparar preços. A qualidade dos materiais, o dimensionamento correto e a instalação adequada são fundamentais para a segurança e a durabilidade do conjunto. Com a JP Vidros, você encontra soluções em vidro e inox planejadas para as necessidades do seu imóvel e do seu orçamento.",
 
     items: [
       "Projetos personalizados para cada ambiente",
@@ -311,7 +311,7 @@ export const guardaCorpoDetail: ServiceDetail = {
       question: "Quanto custa um guarda-corpo de vidro em BH?",
 
       answer:
-        "O valor depende das dimensões, do tipo de vidro, do sistema de fixação, dos acabamentos e das características do local de instalação. A JP Vidraçaria realiza orçamentos personalizados para cada projeto.",
+        "O valor depende das dimensões, do tipo de vidro, do sistema de fixação, dos acabamentos e das características do local de instalação. A JP Vidros realiza orçamentos personalizados para cada projeto.",
     },
 
     {
@@ -322,7 +322,7 @@ export const guardaCorpoDetail: ServiceDetail = {
     },
 
     {
-      question: "A JP Vidraçaria instala corrimão de inox?",
+      question: "A JP Vidros instala corrimão de inox?",
 
       answer:
         "Sim. Oferecemos soluções em corrimãos de inox sob medida para escadas, rampas e outros ambientes que necessitam de apoio durante a circulação.",
@@ -374,7 +374,7 @@ export const guardaCorpoDetail: ServiceDetail = {
       question: "Como solicitar um orçamento de guarda-corpo ou corrimão?",
 
       answer:
-        "Entre em contato com a JP Vidraçaria pelo WhatsApp. Envie informações, medidas aproximadas e fotografias do local para que possamos conhecer melhor seu projeto e orientar os próximos passos.",
+        "Entre em contato com a JP Vidros pelo WhatsApp. Envie informações, medidas aproximadas e fotografias do local para que possamos conhecer melhor seu projeto e orientar os próximos passos.",
     },
   ],
 
@@ -384,7 +384,7 @@ export const guardaCorpoDetail: ServiceDetail = {
     highlight: "Segurança, Elegância e Qualidade.",
 
     description:
-      "Seja para uma escada, sacada, varanda ou área de circulação, conte com a JP Vidraçaria para desenvolver seu guarda-corpo de vidro, guarda-corpo de inox ou corrimão sob medida.",
+      "Seja para uma escada, sacada, varanda ou área de circulação, conte com a JP Vidros para desenvolver seu guarda-corpo de vidro, guarda-corpo de inox ou corrimão sob medida.",
 
     benefits: [
       "Soluções em vidro e inox",
@@ -397,7 +397,7 @@ export const guardaCorpoDetail: ServiceDetail = {
     buttonText: "Quero Solicitar Meu Orçamento",
 
     whatsappMessage:
-      "Olá! Vim pelo site da JP Vidraçaria e gostaria de solicitar um orçamento para guarda-corpo de vidro, guarda-corpo de inox ou corrimão sob medida.",
+      "Olá! Vim pelo site da JP Vidros e gostaria de solicitar um orçamento para guarda-corpo de vidro, guarda-corpo de inox ou corrimão sob medida.",
   },
 
   seo: {

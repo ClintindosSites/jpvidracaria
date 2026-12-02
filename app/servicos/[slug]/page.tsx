@@ -76,7 +76,7 @@ export async function generateMetadata({
       title,
       description,
       url,
-      siteName: "JP Vidraçaria",
+      siteName: "JP Vidros",
       locale: "pt_BR",
       type: "website",
 

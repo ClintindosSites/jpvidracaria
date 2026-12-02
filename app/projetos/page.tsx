@@ -11,7 +11,7 @@ export const metadata: Metadata = {
   title: "Projetos de Vidraçaria em Belo Horizonte",
 
   description:
-    "Conheça os projetos da JP Vidraçaria em Belo Horizonte. Box para banheiro, espelhos sob medida, portas de vidro, janelas, esquadrias de alumínio e pergolados.",
+    "Conheça os projetos da JP Vidros, vidraçaria em Belo Horizonte. Box para banheiro, espelhos sob medida, portas de vidro, janelas, esquadrias de alumínio e pergolados.",
 
   alternates: {
     canonical: "/projetos",

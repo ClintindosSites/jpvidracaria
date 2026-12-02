@@ -30,7 +30,7 @@ export const services: Service[] = [
     seo: {
       title: "Espelhos Sob Medida em BH",
       description:
-        "Espelhos sob medida em Belo Horizonte para ambientes residenciais e comerciais. Transforme sua decoração com a JP Vidraçaria.",
+        "Espelhos sob medida em Belo Horizonte para ambientes residenciais e comerciais. Transforme sua decoração com a JP Vidros.",
     },
   },
   {
@@ -45,7 +45,7 @@ export const services: Service[] = [
     seo: {
       title: "Portas de Vidro Sob Medida em BH",
       description:
-        "Portas de vidro sob medida em Belo Horizonte. Soluções para residências e comércios. Solicite seu orçamento com a JP Vidraçaria.",
+        "Portas de vidro sob medida em Belo Horizonte. Soluções para residências e comércios. Solicite seu orçamento com a JP Vidros.",
     },
   },
   {
@@ -95,7 +95,7 @@ export const services: Service[] = [
     seo: {
       title: "Pergolados de Vidro Sob Medida em BH",
       description:
-        "Pergolados de vidro sob medida em Belo Horizonte para varandas, áreas gourmet e espaços de lazer. Solicite seu orçamento com a JP Vidraçaria.",
+        "Pergolados de vidro sob medida em Belo Horizonte para varandas, áreas gourmet e espaços de lazer. Solicite seu orçamento com a JP Vidros.",
     },
   },
   {
@@ -120,7 +120,7 @@ export const services: Service[] = [
       title: "Armários de Vidro e Fechamento de Pia em BH",
 
       description:
-        "Fechamento de pia e armários de vidro sob medida em Belo Horizonte. Solicite seu orçamento com a JP Vidraçaria.",
+        "Fechamento de pia e armários de vidro sob medida em Belo Horizonte. Solicite seu orçamento com a JP Vidros.",
     },
   },
   {
@@ -145,7 +145,7 @@ export const services: Service[] = [
       title: "Guarda-Corpo de Vidro e Inox em BH",
 
       description:
-        "Guarda-corpos de vidro, inox e corrimãos sob medida em Belo Horizonte. Solicite seu orçamento com a JP Vidraçaria.",
+        "Guarda-corpos de vidro, inox e corrimãos sob medida em Belo Horizonte. Solicite seu orçamento com a JP Vidros.",
     },
   },
 ];

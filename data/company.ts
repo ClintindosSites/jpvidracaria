@@ -1,5 +1,5 @@
 export const company = {
-  name: "JP Vidraçaria",
+  name: "JP Vidros",
   description: "Soluções em vidros e esquadrias de alumínio sob medida.",
   phone: "(31) 99879-4945",
   whatsapp: "5531998794945",
@@ -11,5 +11,5 @@ export const company = {
   website: process.env.NEXT_PUBLIC_SITE_URL || "",
   copyrightYear: 2026,
   defaultMessage:
-    "Olá! Vim pelo site da JP Vidraçaria e gostaria de solicitar um orçamento.",
+    "Olá! Vim pelo site da JP Vidros e gostaria de solicitar um orçamento.",
 };

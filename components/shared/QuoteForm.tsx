@@ -35,7 +35,7 @@ export default function QuoteForm() {
     if (!name || !location || !service) return;
 
     const whatsappMessage = [
-      "Olá! Vim pelo site da JP Vidraçaria e gostaria de solicitar um orçamento.",
+      "Olá! Vim pelo site da JP Vidros e gostaria de solicitar um orçamento.",
       "",
       `*Nome:* ${name}`,
       `*Localização:* ${location}`,

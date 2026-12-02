@@ -11,7 +11,7 @@ export const metadata: Metadata = {
   title: "Contato e Orçamento de Vidraçaria em BH",
 
   description:
-    "Entre em contato com a JP Vidraçaria em Belo Horizonte e solicite seu orçamento de box para banheiro, espelhos, vidros e esquadrias de alumínio sob medida.",
+    "Entre em contato com a JP Vidros em Belo Horizonte e solicite seu orçamento de box para banheiro, espelhos, vidros e esquadrias de alumínio sob medida.",
 
   alternates: {
     canonical: "/contato",
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
     images: [
       {
         url: "/images/opengraph-contato.webp",
-        alt: "JP Vidraçaria em Belo Horizonte",
+        alt: "JP Vidros, vidraçaria em Belo Horizonte",
       },
     ],
   },

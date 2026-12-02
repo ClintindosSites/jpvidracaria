@@ -15,7 +15,7 @@ export default function ServicesSection() {
           title="Soluções em Vidros e Esquadrias"
           description="
             Seja para construir, reformar ou renovar seu
-            imóvel, encontre na JP Vidraçaria a solução
+            imóvel, encontre na JP Vidros a solução
             sob medida ideal para seu projeto.
           "
           className="mb-12 md:mb-16"
@@ -50,7 +50,7 @@ export default function ServicesSection() {
           <WhatsAppButton
             variant="secondary"
             text="Solicitar meu orçamento"
-            message="Olá! Conheci os serviços da JP Vidraçaria pelo site e gostaria de solicitar um orçamento personalizado."
+            message="Olá! Conheci os serviços da JP Vidros pelo site e gostaria de solicitar um orçamento personalizado."
             className="w-full sm:w-auto"
           />
 

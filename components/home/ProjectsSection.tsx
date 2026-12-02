@@ -43,7 +43,7 @@ export default function ProjectsSection() {
           <WhatsAppButton
             variant="secondary"
             text="Solicitar meu orçamento"
-            message="Olá! Conheci os projetos da JP Vidraçaria pelo site e gostaria de solicitar um orçamento."
+            message="Olá! Conheci os projetos da JP Vidros pelo site e gostaria de solicitar um orçamento."
             className="w-full sm:w-auto"
           />
 

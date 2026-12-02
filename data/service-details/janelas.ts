@@ -306,7 +306,7 @@ export const janelasDetail: ServiceDetail = {
       question: "Quanto custa uma janela de vidro sob medida em BH?",
 
       answer:
-        "O valor depende das dimensões, da quantidade de folhas, do modelo de abertura, do tipo de vidro e dos acabamentos. Solicite um orçamento personalizado com a JP Vidraçaria para encontrar a melhor solução para seu imóvel.",
+        "O valor depende das dimensões, da quantidade de folhas, do modelo de abertura, do tipo de vidro e dos acabamentos. Solicite um orçamento personalizado com a JP Vidros para encontrar a melhor solução para seu imóvel.",
     },
 
     {
@@ -359,7 +359,7 @@ export const janelasDetail: ServiceDetail = {
     },
 
     {
-      question: "A JP Vidraçaria instala janelas em Belo Horizonte?",
+      question: "A JP Vidros instala janelas em Belo Horizonte?",
 
       answer:
         "Sim! Trabalhamos com janelas sob medida e instalação profissional em Belo Horizonte. Entre em contato para consultar as condições de atendimento em seu endereço.",
@@ -392,7 +392,7 @@ export const janelasDetail: ServiceDetail = {
     buttonText: "Quero Minhas Janelas Sob Medida",
 
     whatsappMessage:
-      "Olá! Vim pelo site da JP Vidraçaria e gostaria de solicitar um orçamento para janelas de vidro sob medida.",
+      "Olá! Vim pelo site da JP Vidros e gostaria de solicitar um orçamento para janelas de vidro sob medida.",
   },
 
   // SEO
@@ -401,7 +401,7 @@ export const janelasDetail: ServiceDetail = {
     title: "Janelas de Vidro Sob Medida em BH",
 
     description:
-      "Janelas de vidro sob medida em Belo Horizonte. Modelos de duas e quatro folhas, basculantes, maxim-ar e fixas. Solicite seu orçamento com a JP Vidraçaria.",
+      "Janelas de vidro sob medida em Belo Horizonte. Modelos de duas e quatro folhas, basculantes, maxim-ar e fixas. Solicite seu orçamento com a JP Vidros.",
     image: "/images/services/janelas-de-vidro/opengraph-image.webp",
   },
 };

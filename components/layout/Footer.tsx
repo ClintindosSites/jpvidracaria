@@ -47,14 +47,14 @@ export default function Footer() {
             </h2>
 
             <p className="text-sm text-white/70 md:text-base">
-              Conte com a JP Vidraçaria para seu próximo projeto.
+              Conte com a JP Vidros para seu próximo projeto.
             </p>
           </div>
 
           <WhatsAppButton
             variant="primary"
             text="Solicitar orçamento"
-            message="Olá! Vim pelo site da JP Vidraçaria e gostaria de solicitar um orçamento."
+            message="Olá! Vim pelo site da JP Vidros e gostaria de solicitar um orçamento."
             className="w-full shrink-0 md:w-auto"
           />
         </div>
@@ -72,10 +72,10 @@ export default function Footer() {
           {/* COLUNA 1 - EMPRESA */}
 
           <div className="flex flex-col items-start gap-5">
-            <Link href="/" aria-label="JP Vidraçaria - Início">
+            <Link href="/" aria-label="JP Vidros - Início">
               <Image
                 src="/images/logo.webp"
-                alt="JP Vidraçaria"
+                alt="JP Vidros"
                 width={220}
                 height={100}
                 className="h-auto w-48 object-contain"
@@ -148,7 +148,7 @@ export default function Footer() {
               Nossos serviços
             </h3>
 
-            <nav aria-label="Serviços da JP Vidraçaria">
+            <nav aria-label="Serviços da JP Vidros">
               <ul className="flex flex-col gap-3">
                 {services.map(service => (
                   <li key={service.slug}>
@@ -230,7 +230,7 @@ export default function Footer() {
               <WhatsAppButton
                 variant="primary"
                 text="Fale conosco"
-                message="Olá! Gostaria de conhecer os serviços da JP Vidraçaria."
+                message="Olá! Gostaria de conhecer os serviços da JP Vidros."
                 className="w-full"
                 showArrow={false}
               />
@@ -253,9 +253,9 @@ export default function Footer() {
               md:text-sm
             "
           >
-            JP Vidraçaria — Especialista em soluções sob medida em vidros,
-            espelhos, box para banheiro, portas, janelas, esquadrias de alumínio
-            e pergolados de vidro em Belo Horizonte, Minas Gerais.
+            JP Vidros — Vidraçaria especialista em soluções sob medida em
+            vidros, espelhos, box para banheiro, portas, janelas, esquadrias de
+            alumínio e pergolados de vidro em Belo Horizonte, Minas Gerais.
           </p>
         </div>
       </div>

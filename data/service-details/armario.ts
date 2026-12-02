@@ -328,7 +328,7 @@ export const armariosDetail: ServiceDetail = {
       question: "Quanto custa um armário de vidro para pia em BH?",
 
       answer:
-        "O valor depende das medidas da bancada, do tipo de vidro, dos perfis de alumínio e da quantidade de portas. Entre em contato com a JP Vidraçaria e solicite um orçamento personalizado.",
+        "O valor depende das medidas da bancada, do tipo de vidro, dos perfis de alumínio e da quantidade de portas. Entre em contato com a JP Vidros e solicite um orçamento personalizado.",
     },
 
     {
@@ -414,7 +414,7 @@ export const armariosDetail: ServiceDetail = {
     buttonText: "Quero Meu Armário de Vidro",
 
     whatsappMessage:
-      "Olá! Vim pelo site da JP Vidraçaria e gostaria de solicitar um orçamento para armário de vidro ou fechamento de pia sob medida.",
+      "Olá! Vim pelo site da JP Vidros e gostaria de solicitar um orçamento para armário de vidro ou fechamento de pia sob medida.",
   },
 
   // SEO

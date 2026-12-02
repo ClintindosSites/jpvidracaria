@@ -74,7 +74,7 @@ export default function HowItWorksSection() {
 
         <SectionHeading
           badge="Como funciona"
-          title="Veja Como é Simples Contratar a JP Vidraçaria"
+          title="Veja Como é Simples Contratar a JP Vidros"
           description="Do primeiro contato à instalação, conte com um atendimento personalizado para transformar seu projeto em realidade."
           className="mb-10 md:mb-14"
         />
@@ -196,7 +196,7 @@ export default function HowItWorksSection() {
           <WhatsAppButton
             variant="secondary"
             text="Solicitar meu orçamento"
-            message="Olá! Gostaria de solicitar um orçamento com a JP Vidraçaria. Podemos conversar sobre meu projeto?"
+            message="Olá! Gostaria de solicitar um orçamento com a JP Vidros. Podemos conversar sobre meu projeto?"
             className="w-full sm:w-auto"
           />
         </div>

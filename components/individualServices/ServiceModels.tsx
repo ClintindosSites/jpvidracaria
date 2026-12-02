@@ -153,7 +153,7 @@ export default function ServiceModels({ service }: ServiceModelsProps) {
             <WhatsAppButton
               text="Falar com um especialista"
               message={
-                `Olá! Vim pelo site da JP Vidraçaria. ` +
+                `Olá! Vim pelo site da JP Vidros. ` +
                 `Tenho interesse em ${hero.highlight} ` +
                 `e gostaria de ajuda para escolher o modelo ideal.`
               }
