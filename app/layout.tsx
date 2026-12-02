@@ -8,6 +8,7 @@ import Header from "@/components/layout/Header";
 import Footer from "@/components/layout/Footer";
 import { Suspense } from "react";
 import WhatsAppFloat from "@/components/shared/WhatsAppFloat";
+import LocalBusinessSchema from "@/components/seo/LocalSchemaBusiness";
 const inter = Inter({
   subsets: ["latin"],
   variable: "--font-inter",
@@ -21,17 +22,16 @@ const montserrat = Montserrat({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL(
-    company.website || "https://jpvidracaria-pi.vercel.app"
-  ),
+  metadataBase: new URL(company.website || "https://jpvidros.com.br"),
 
   title: {
-    default: "Vidraçaria em BH | JP Vidros",
+    default:
+      "Vidraçaria em Belo Horizonte e Região Metropolitana | Chame agora e solicite seu orçamento",
     template: "%s | JP Vidros",
   },
 
   description:
-    "Vidraçaria em Belo Horizonte especializada em box para banheiro, espelhos sob medida, portas e janelas de vidro, esquadrias de alumínio e pergolados. Solicite seu orçamento.",
+    "Vidraçaria em Belo Horizonte e região metropolitana, especializada em box para banheiro, espelhos sob medida, portas e janelas de vidro, esquadrias de alumínio e pergolados. Visite nosso site e solicite seu orçamento.",
 
   applicationName: company.name,
 
@@ -59,10 +59,11 @@ export const metadata: Metadata = {
 
     siteName: company.name,
 
-    title: "JP Vidros | Vidraçaria em Belo Horizonte",
+    title:
+      "Vidraçaria em Belo Horizonte e Região Metropolitana | Chame agora e solicite seu orçamento",
 
     description:
-      "Soluções em vidros e esquadrias de alumínio sob medida. Transforme seu ambiente com a JP Vidros.",
+      "Vidraçaria em Belo Horizonte e região metropolitana, especializada em box para banheiro, espelhos sob medida, portas e janelas de vidro, esquadrias de alumínio e pergolados. Visite nosso site e solicite seu orçamento.",
 
     images: [
       {
@@ -77,10 +78,11 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
 
-    title: "JP Vidros | Vidraçaria em Belo Horizonte",
+    title:
+      "Vidraçaria em Belo Horizonte e Região Metropolitana | Chame agora e solicite seu orçamento",
 
     description:
-      "Soluções em vidros e esquadrias de alumínio sob medida em Belo Horizonte.",
+      "Vidraçaria em Belo Horizonte e região metropolitana, especializada em box para banheiro, espelhos sob medida, portas e janelas de vidro, esquadrias de alumínio e pergolados. Visite nosso site e solicite seu orçamento.",
 
     images: ["/images/opengraph-image.webp"],
   },
@@ -100,6 +102,8 @@ export default function RootLayout({
           antialiased
         `}
       >
+        <LocalBusinessSchema />
+
         <Suspense fallback={<div className="h-20 w-full bg-primary" />}>
           <Header />
         </Suspense>

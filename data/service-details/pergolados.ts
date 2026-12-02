@@ -6,7 +6,7 @@ export const pergoladosDetail: ServiceDetail = {
   // HERO
 
   hero: {
-    badge: "Pergolados de vidro em Belo Horizonte",
+    badge: "Pergolados de vidro em Belo Horizonte ",
 
     title: "Aproveite Muito Mais Seu Espaço Com",
 
@@ -421,10 +421,10 @@ export const pergoladosDetail: ServiceDetail = {
   // SEO
 
   seo: {
-    title: "Pergolados e Coberturas de Vidro em BH",
+    title: "Pergolados e Coberturas de Vidro em BH e Região Metropolitana",
 
     description:
-      "Pergolados e coberturas de vidro sob medida em Belo Horizonte para áreas gourmet, varandas, jardins e garagens. Solicite seu orçamento com a JP Vidros.",
+      "Pergolados e coberturas de vidro sob medida em Belo Horizonte e região metropolitana para áreas gourmet, varandas, jardins e garagens. Solicite seu orçamento com a JP Vidros.",
     image: "/images/services/pergolados/opengraph-image.webp",
   },
 };

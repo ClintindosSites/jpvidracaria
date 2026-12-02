@@ -7,4 +7,6 @@ export interface Project {
   featured?: boolean;
   serviceSlug?: string;
   video?: string;
+  city?: string;
+  neighborhood?: string;
 }

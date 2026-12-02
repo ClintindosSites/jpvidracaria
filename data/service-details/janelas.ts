@@ -398,7 +398,7 @@ export const janelasDetail: ServiceDetail = {
   // SEO
 
   seo: {
-    title: "Janelas de Vidro Sob Medida em BH",
+    title: "Janelas de Vidro Sob Medida em BH e Região Metropolitana",
 
     description:
       "Janelas de vidro sob medida em Belo Horizonte. Modelos de duas e quatro folhas, basculantes, maxim-ar e fixas. Solicite seu orçamento com a JP Vidros.",

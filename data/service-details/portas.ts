@@ -373,7 +373,8 @@ export const portasDetail: ServiceDetail = {
   // SEO
 
   seo: {
-    title: "Portas de Vidro Sob Medida em BH",
+    title:
+      "Solicite seu Orçamento de Portas de Vidro Sob Medida em BH e Região Metropolitana",
 
     description:
       "Portas de vidro sob medida em Belo Horizonte. Modelos Slide Door, pivotantes e de correr com instalação profissional. Solicite seu orçamento com a JP Vidros.",

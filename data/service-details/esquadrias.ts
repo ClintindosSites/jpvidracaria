@@ -419,10 +419,11 @@ export const esquadriasDetail: ServiceDetail = {
   // SEO
 
   seo: {
-    title: "Esquadrias de Alumínio em BH Sob Medida",
+    title:
+      "Esquadrias de Alumínio Sob Medida em Belo Horizonte e Região Metropolitana",
 
     description:
-      "Esquadrias de alumínio em Belo Horizonte. Linhas Suprema, Gold, Pesada e 45 para portas, janelas e projetos sob medida. Solicite seu orçamento.",
+      "Esquadrias de alumínio em Belo Horizonte e grande BH. Linhas Suprema, Gold, Pesada e 45 para portas, janelas e projetos sob medida. Solicite seu orçamento.",
     image: "/images/services/esquadrias/opengraph-image.webp",
   },
 };

@@ -324,10 +324,11 @@ export const boxDetail: ServiceDetail = {
   },
 
   seo: {
-    title: "Box para Banheiro em BH Sob Medida",
+    title: "Box para Banheiro Sob Medida em BH e Região",
 
     description:
-      "Box para banheiro sob medida em Belo Horizonte. Modelos frontais, de canto, de abrir e até o teto. Conheça as opções e solicite seu orçamento com a JP Vidros.",
+      "Instalação de box para banheiro sob medida em Belo Horizonte, Contagem, Nova Lima e região metropolitana. Solicite seu orçamento.",
+
     image: "/images/services/box/opengraph-image.webp",
   },
 };

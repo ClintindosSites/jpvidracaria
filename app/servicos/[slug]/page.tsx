@@ -15,6 +15,7 @@ import ServiceCostBenefit from "@/components/individualServices/ServiceCostBenef
 import ServiceProjects from "@/components/individualServices/ServiceProjects";
 import ServiceFAQ from "@/components/individualServices/ServicesFAQ";
 import ServiceCTA from "@/components/individualServices/ServicesCTA";
+import ServiceAreas from "@/components/shared/ServiceAreas";
 
 interface ServicePageProps {
   params: Promise<{
@@ -182,6 +183,8 @@ export default async function ServicePage({ params }: ServicePageProps) {
           </div>
         </section>
       )}
+
+      <ServiceAreas serviceName={service.title} />
 
       <ServiceFAQ service={detail} />
 

@@ -420,10 +420,10 @@ export const armariosDetail: ServiceDetail = {
   // SEO
 
   seo: {
-    title: "Armário de Vidro e Fechamento de Pia em BH",
+    title: "Armário de Vidro e Fechamento de Pia em BH e região metropolitana",
 
     description:
-      "Armários de vidro e fechamento de pia sob medida em Belo Horizonte. Soluções para cozinhas, banheiros e áreas gourmet. Solicite seu orçamento.",
+      "Armários de vidro e fechamento de pia sob medida em Belo Horizonte e região metropolitana. Soluções para cozinhas, banheiros e áreas gourmet. Solicite seu orçamento.",
     image: "/images/services/armario-de-vidro/opengraph-image.webp",
   },
 };

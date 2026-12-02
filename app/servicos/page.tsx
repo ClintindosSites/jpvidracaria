@@ -9,6 +9,8 @@ import ServicesCTA from "@/components/services/ServicesCTA";
 
 import HowItWorksSection from "@/components/shared/HowItWorksSection";
 
+import ServiceAreas from "@/components/shared/ServiceAreas";
+
 import { company } from "@/data/company";
 
 export const metadata: Metadata = {
@@ -53,6 +55,8 @@ export default function ServicesPage() {
       <ServicesBenefits />
 
       <HowItWorksSection />
+
+      <ServiceAreas />
 
       <ServicesCTA />
     </>

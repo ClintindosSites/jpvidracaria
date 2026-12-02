@@ -401,7 +401,8 @@ export const guardaCorpoDetail: ServiceDetail = {
   },
 
   seo: {
-    title: "Guarda-Corpo de Vidro, Inox e Corrimão em BH",
+    title:
+      "Guarda-Corpo de Vidro e Corrimão de Inox em Belo Horizonte e Região Metropolitana",
 
     description:
       "Guarda-corpos de vidro, guarda-corpos de inox e corrimãos sob medida em Belo Horizonte. Soluções para escadas, sacadas e varandas. Solicite seu orçamento.",

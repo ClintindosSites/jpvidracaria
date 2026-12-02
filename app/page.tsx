@@ -6,7 +6,7 @@ import HowItWorksSection from "@/components/shared/HowItWorksSection";
 import ReviewsSection from "@/components/home/ReviewsSection";
 import FAQSection from "@/components/home/FAQSection";
 import QuoteSection from "@/components/home/QuoteSection";
-
+import ServiceAreas from "@/components/shared/ServiceAreas";
 export default function Home() {
   return (
     <>
@@ -16,6 +16,7 @@ export default function Home() {
       <ProjectsSection />
       <HowItWorksSection />
       <ReviewsSection />
+      <ServiceAreas />
       <FAQSection />
       <QuoteSection />
     </>

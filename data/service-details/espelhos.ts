@@ -377,7 +377,7 @@ export const espelhosDetail: ServiceDetail = {
   // SEO
 
   seo: {
-    title: "Espelhos Sob Medida em BH | Fabricação e Instalação",
+    title: "Espelhos Sob Medida em Belo Horizonte | Fabricação e Instalação",
 
     description:
       "Espelhos sob medida em Belo Horizonte para banheiros, salas, closets e comércios. Modelos decorativos, orgânicos, bisotados e lapidados. Solicite seu orçamento.",
