@@ -10,6 +10,8 @@ import { Suspense } from "react";
 import WhatsAppFloat from "@/components/shared/WhatsAppFloat";
 import LocalBusinessSchema from "@/components/seo/LocalSchemaBusiness";
 import { GoogleTagManager } from "@next/third-parties/google";
+import Script from "next/script";
+import TrackingButtons from "@/components/shared/TrackingButtons";
 
 const inter = Inter({
   subsets: ["latin"],
@@ -105,6 +107,30 @@ export default function RootLayout({
           antialiased
         `}
       >
+        {/* GOOGLE ADS */}
+
+        <Script
+          src="https://www.googletagmanager.com/gtag/js?id=AW-18609967500"
+          strategy="afterInteractive"
+        />
+
+        <Script id="google-ads" strategy="afterInteractive">
+          {`
+    window.dataLayer = window.dataLayer || [];
+
+    function gtag(){
+      dataLayer.push(arguments);
+    }
+
+    gtag('js', new Date());
+
+    gtag('config', 'AW-18609967500');
+  `}
+        </Script>
+
+        {/* RASTREAMENTO DE CONVERSÕES */}
+
+        <TrackingButtons />
         <LocalBusinessSchema />
 
         <Suspense fallback={<div className="h-20 w-full bg-primary" />}>
