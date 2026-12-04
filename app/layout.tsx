@@ -9,6 +9,8 @@ import Footer from "@/components/layout/Footer";
 import { Suspense } from "react";
 import WhatsAppFloat from "@/components/shared/WhatsAppFloat";
 import LocalBusinessSchema from "@/components/seo/LocalSchemaBusiness";
+import { GoogleTagManager } from "@next/third-parties/google";
+
 const inter = Inter({
   subsets: ["latin"],
   variable: "--font-inter",
@@ -95,6 +97,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="pt-BR">
+      <GoogleTagManager gtmId="GTM-WM5QPSQH" />
       <body
         className={`
           ${inter.variable}
