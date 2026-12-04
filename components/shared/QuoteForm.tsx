@@ -6,6 +6,7 @@ import { ShieldCheck } from "lucide-react";
 
 import { company } from "@/data/company";
 import { services } from "@/data/services";
+import { trackWhatsAppConversion } from "@/lib/tracking";
 
 const inputClassName = `
   w-full rounded-lg border border-slate-200
@@ -47,7 +48,9 @@ export default function QuoteForm() {
       whatsappMessage
     )}`;
 
-    window.location.href = whatsappUrl;
+    // REGISTRAR CONVERSÃO E ABRIR WHATSAPP
+
+    trackWhatsAppConversion(whatsappUrl);
   }
 
   return (
